@@ -1,0 +1,91 @@
+{
+  "model": "LinenCageCart",
+  "sourceSha256": "52e1949e8e5730f608303eb106b52e20ceaee84a8510baa06d277576367a9ad8",
+  "sourceTriangles": 500000,
+  "maps": {
+    "Albedo": {
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "gamePixels": [
+        2048,
+        2048
+      ]
+    },
+    "MetallicGloss": {
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "gamePixels": [
+        2048,
+        2048
+      ]
+    },
+    "Normal": {
+      "sourcePixels": [
+        2048,
+        2048
+      ],
+      "gamePixels": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "farMaps": {
+    "Albedo": {
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "gamePixels": [
+        512,
+        512
+      ]
+    },
+    "MetallicGloss": {
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "gamePixels": [
+        512,
+        512
+      ]
+    },
+    "Normal": {
+      "sourcePixels": [
+        2048,
+        2048
+      ],
+      "gamePixels": [
+        512,
+        512
+      ]
+    }
+  },
+  "near": {
+    "triangles": 8796,
+    "widthDepthHeightMetres": [
+      1.2377,
+      1.6815,
+      0.882
+    ],
+    "uvLayers": 1,
+    "slots": 1,
+    "fbxBytes": 790268
+  },
+  "far": {
+    "triangles": 2795,
+    "widthDepthHeightMetres": [
+      1.2363,
+      1.6854,
+      0.871
+    ],
+    "uvLayers": 1,
+    "slots": 1,
+    "fbxBytes": 282492
+  }
+}
