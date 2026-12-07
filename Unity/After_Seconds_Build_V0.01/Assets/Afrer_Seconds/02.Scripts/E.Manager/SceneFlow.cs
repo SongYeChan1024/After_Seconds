@@ -17,7 +17,6 @@ using UnityEngine.SceneManagement;
 public sealed class SceneFlow : MonoBehaviour
 {
     
-    public const string RootPath = "Assets/Afrer_Seconds/01.Scenes/GameRoot.unity";
     [SerializeField] private string startingFloorPath;
     [SerializeField] private GameObject playerRigPrefab;
     private LoadingScreen loadingScreen;

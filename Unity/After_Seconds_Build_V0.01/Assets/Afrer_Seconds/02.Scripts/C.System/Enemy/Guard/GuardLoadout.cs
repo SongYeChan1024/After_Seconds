@@ -23,6 +23,7 @@ public sealed class GuardLoadout : DamageReceiver, IInteractable
     public bool InteractionBlocked { private get; set; }
     public bool IsDown => CurrentHP == 0;
     public event Action TakenDown;
+    public static event Action<GuardLoadout> AnySpawned, AnyTakenDown;
     private GuardImpactPose impact;
     private bool takingContactHit;
 
@@ -50,6 +51,7 @@ public sealed class GuardLoadout : DamageReceiver, IInteractable
     {
         base.Awake();
         body = GetComponent<CharacterController>();
+        AnySpawned?.Invoke(this);
         if (!carriedItem || !carriedItem.WorldPrefab) return;
         carried = Instantiate(carriedItem.WorldPrefab, transform).GetComponent<WorldItem>();
         carried.transform.localPosition = new Vector3(.25f,.91f,.04f);
@@ -147,6 +149,7 @@ public sealed class GuardLoadout : DamageReceiver, IInteractable
         var direction = swap.UseFallenBody(body, carried, dutyItem, impact?.ImpactDirection ?? transform.forward);
         CurrentHP = 0;
         TakenDown?.Invoke();
+        AnyTakenDown?.Invoke(this);
         body.enabled = false;
         // 권총이 누운 몸 아래에 묻히지 않도록 허리 바깥쪽으로 떨어뜨린다.
         if (carried) carried.UnholsterToWorld(transform.right * 1.25f);

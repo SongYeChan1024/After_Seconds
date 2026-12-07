@@ -1,0 +1,39 @@
+{
+  "asset": "MopBucketCart",
+  "region": "staff",
+  "source": "VARCO 3D",
+  "workspaceTier": "CREATOR",
+  "flowId": "e40ced43-5d79-4a5e-a1df-811f8d7c068e",
+  "executionId": "26d423ed-a056-4b24-9e20-a47ac16a242b",
+  "sharedBatchEstimatePoints": 1000,
+  "imageModel": "nano-banana-pro",
+  "licenseSetting": "PRIVATE",
+  "sourceNodes": {
+    "TextInput": "724465c1-8736-47d6-ba23-d1bcfca95014",
+    "GenerateImage": "10a5201d-362f-49f5-8115-13e9052736db",
+    "Generate3D": "bb5d1ec9-e4b8-4429-91c9-f339cac3a7de"
+  },
+  "meshTaskId": "99e75070-d6f7-4545-adbb-2ad2f6a09e36",
+  "purpose": "Wheeled mop bucket with wringer used to clean spills at dish return, the staff laundry and the dining floor.",
+  "placementRoomIds": [
+    "W03",
+    "W06"
+  ],
+  "support": "floor",
+  "targetLongestDimensionMetres": 0.62,
+  "referenceFile": "reference.png",
+  "referenceSha256": "3d1366efd6f9e88c4ea3240c9837913cdd24f5fdd03d026707b70f4ccb37ebb5",
+  "originalFile": "result.glb",
+  "originalBytes": 8760976,
+  "originalSha256": "64c8c54abfec374a1d3c5c0c34070761a7672c0cc434159372f157d6d69f1c59",
+  "triangles": 16000,
+  "embeddedImages": 2,
+  "materialTextureInputs": [
+    {
+      "albedo": 0,
+      "normal": 1,
+      "metallicRoughness": null,
+      "occlusion": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "asset": "ShiftCardPunch",
+  "region": "security",
+  "source": "VARCO 3D",
+  "workspaceTier": "CREATOR",
+  "flowId": "e40ced43-5d79-4a5e-a1df-811f8d7c068e",
+  "executionId": "37e9b2f2-6664-4e70-bc30-8b6b10b38049",
+  "sharedBatchEstimatePoints": 1000,
+  "imageModel": "nano-banana-pro",
+  "licenseSetting": "PRIVATE",
+  "sourceNodes": {
+    "TextInput": "9adc2ea1-a9f4-4e3c-89a6-c170c51fffe4",
+    "GenerateImage": "ce26021f-cc5f-4275-8518-8faa2f1c5e60",
+    "Generate3D": "7db5a49e-ea78-4e88-b71d-db749fe57446"
+  },
+  "meshTaskId": "d84b8518-8217-4434-b3e0-bba8c2c24097",
+  "purpose": "A mechanical time-card punch records staff handovers at the staffed entry log desk.",
+  "placementRoomIds": [
+    "C02"
+  ],
+  "support": "bench",
+  "targetLongestDimensionMetres": 0.34,
+  "referenceFile": "reference.png",
+  "referenceSha256": "e44ad3d1c4dc47be93d710394f463a35992ba694ca5dcbc19b3b843eafb95dda",
+  "originalFile": "result.glb",
+  "originalBytes": 6849236,
+  "originalSha256": "de7e7adaa115fbb48acaab3d75c3414813f3f50cf4b68937bb06c4cdb149ffb4",
+  "triangles": 16000,
+  "embeddedImages": 2,
+  "materialTextureInputs": [
+    {
+      "albedo": 0,
+      "normal": 1,
+      "metallicRoughness": null,
+      "occlusion": null
+    }
+  ]
+}

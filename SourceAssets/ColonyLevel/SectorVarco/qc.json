@@ -1,0 +1,871 @@
+{
+  "ShiftCardPunch": {
+    "id": "ShiftCardPunch",
+    "sector": "security",
+    "purpose": "A mechanical time-card punch records staff handovers at the staffed entry log desk.",
+    "rooms": [
+      "C02"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.34,
+    "sourceTriangles": 16000,
+    "triangles": 5900,
+    "budget": 5901,
+    "dimensions": {
+      "length": 0.34,
+      "depth": 0.2506,
+      "height": 0.3504
+    },
+    "uv": true,
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7968,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 5900,
+      "weldedVertices": 2918,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "textures": {
+      "Albedo": "ShiftCardPunch_Albedo.png",
+      "Normal": "ShiftCardPunch_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "yawDegrees": 0.0,
+    "fbx": "Props/SectorVarco/ShiftCardPunch.fbx",
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/ShiftCardPunch",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/ShiftCardPunch",
+    "reviewed": true,
+    "files": [
+      "ShiftCardPunch.fbx",
+      "ShiftCardPunch_Albedo.png",
+      "ShiftCardPunch_Normal.png"
+    ],
+    "assetSha256": {
+      "ShiftCardPunch.fbx": "0f64214b21fd2bdd069c9059da201b1abf659f742075e993a05a0d1fee670e81",
+      "ShiftCardPunch_Albedo.png": "cf010c2f36ec5a46792438b3d07dc90328574bda85601c5dfbf306dec75e56c0",
+      "ShiftCardPunch_Normal.png": "9756207495033e77199c67df956c9f3b444092985cb5c915321592ce9c367d29"
+    }
+  },
+  "OperatorHeadsetStand": {
+    "id": "OperatorHeadsetStand",
+    "sector": "security",
+    "purpose": "A worn shared communications headset left at radio and watch officer consoles between shifts.",
+    "rooms": [
+      "C04",
+      "C06"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.31,
+    "sourceTriangles": 16000,
+    "triangles": 5900,
+    "budget": 5901,
+    "dimensions": {
+      "length": 0.31,
+      "depth": 0.242,
+      "height": 0.4575
+    },
+    "uv": true,
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7916,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 5900,
+      "weldedVertices": 2866,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "textures": {
+      "Albedo": "OperatorHeadsetStand_Albedo.png",
+      "Normal": "OperatorHeadsetStand_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "yawDegrees": 0.0,
+    "fbx": "Props/SectorVarco/OperatorHeadsetStand.fbx",
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/OperatorHeadsetStand",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/OperatorHeadsetStand",
+    "reviewed": true,
+    "files": [
+      "OperatorHeadsetStand.fbx",
+      "OperatorHeadsetStand_Albedo.png",
+      "OperatorHeadsetStand_Normal.png"
+    ],
+    "assetSha256": {
+      "OperatorHeadsetStand.fbx": "b2371241761c1ad0f11013553b8848d9c0ce850741b36b0596dbddb6666b5031",
+      "OperatorHeadsetStand_Albedo.png": "3dfbbb2e582d7ab4daa3350bba6ea5e5a2bf70262948ba7d40e8fd44837c5120",
+      "OperatorHeadsetStand_Normal.png": "6535b90cf7b51b5b75a3813003a5274de78389d650c0d042d6c6f57e9bfdaef2"
+    }
+  },
+  "CargoStrapReel": {
+    "id": "CargoStrapReel",
+    "sector": "logistics",
+    "purpose": "A partly used coil of woven cargo webbing links the receiving clerk and order-picking bench.",
+    "rooms": [
+      "P01",
+      "P02"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.36,
+    "sourceTriangles": 16000,
+    "triangles": 2600,
+    "budget": 2601,
+    "dimensions": {
+      "length": 0.36000001430511475,
+      "depth": 0.2561129331588745,
+      "height": 0.3620317578315735
+    },
+    "uv": true,
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7850,
+      "boundaryEdges": 0,
+      "boundaryLength": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 2600,
+      "weldedVertices": 1150,
+      "boundaryEdges": 0,
+      "boundaryLength": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "textures": {
+      "Albedo": "CargoStrapReel_Albedo.png",
+      "Normal": "CargoStrapReel_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "yawDegrees": 90.0,
+    "fbx": "Props/SectorVarco/CargoStrapReel.fbx",
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/CargoStrapReel",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/CargoStrapReel",
+    "reviewed": true,
+    "files": [
+      "CargoStrapReel.fbx",
+      "CargoStrapReel_Albedo.png",
+      "CargoStrapReel_Normal.png"
+    ],
+    "assetSha256": {
+      "CargoStrapReel.fbx": "c2cad1978c0cc66e361cda4460764d98539f4701a66657f03145916c5d06909d",
+      "CargoStrapReel_Albedo.png": "e747c8eb29fbcd6c16227a0aa3847f17f1fcb4b1b459ebc8b3defd0a5b8a4710",
+      "CargoStrapReel_Normal.png": "6bf6b28be0d54fcd889fdd42afa4139a4074fe7c9a1c7a5071cc94450209acd8"
+    }
+  },
+  "FastenerSortPan": {
+    "id": "FastenerSortPan",
+    "sector": "logistics",
+    "purpose": "A shallow divided repair pan keeps parts from disassembled service equipment together between maintenance and battery service benches.",
+    "rooms": [
+      "P04",
+      "P06"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.32,
+    "sourceTriangles": 16000,
+    "triangles": 2600,
+    "budget": 2601,
+    "dimensions": {
+      "length": 0.3199999928474426,
+      "depth": 0.32004934549331665,
+      "height": 0.05284426361322403
+    },
+    "uv": true,
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7928,
+      "boundaryEdges": 0,
+      "boundaryLength": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 2600,
+      "weldedVertices": 1228,
+      "boundaryEdges": 0,
+      "boundaryLength": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "textures": {
+      "Albedo": "FastenerSortPan_Albedo.png",
+      "Normal": "FastenerSortPan_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "yawDegrees": 0.0,
+    "fbx": "Props/SectorVarco/FastenerSortPan.fbx",
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/FastenerSortPan",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/FastenerSortPan",
+    "reviewed": true,
+    "files": [
+      "FastenerSortPan.fbx",
+      "FastenerSortPan_Albedo.png",
+      "FastenerSortPan_Normal.png"
+    ],
+    "assetSha256": {
+      "FastenerSortPan.fbx": "667ae77f997a81b79063be86490875268a7e590dd0b8bb9d3ee910461a4b255c",
+      "FastenerSortPan_Albedo.png": "032cccf208099af11f9396d12f2d4ffded24eb2e8b36a84fbd862c5e9071c5a6",
+      "FastenerSortPan_Normal.png": "cbfbd4d049d13fe8f42cfe89edea07b88c2ccd925dd949cd6079a653aab516c4"
+    }
+  },
+  "IntakeDialScale": {
+    "id": "IntakeDialScale",
+    "sector": "habitat",
+    "purpose": "Record intake weight at admission and check recovery before returning a resident to the dormitory.",
+    "rooms": [
+      "H01",
+      "H08"
+    ],
+    "support": "floor",
+    "lengthMetres": 0.43,
+    "sourceTriangles": 16000,
+    "triangles": 3200,
+    "budget": 3201,
+    "dimensions": {
+      "length": 0.43,
+      "depth": 0.33151,
+      "height": 0.10313
+    },
+    "ratioDepthHeight": [
+      0.771,
+      0.2398
+    ],
+    "ratioDriftFromSource": 0.00073,
+    "uv": true,
+    "textures": {
+      "Albedo": "IntakeDialScale_Albedo.png",
+      "Normal": "IntakeDialScale_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "fbx": "Props/SectorVarco/IntakeDialScale.fbx",
+    "files": [
+      "IntakeDialScale.fbx",
+      "IntakeDialScale_Albedo.png",
+      "IntakeDialScale_Normal.png"
+    ],
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/IntakeDialScale",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/IntakeDialScale",
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 8002,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 3200,
+      "weldedVertices": 1602,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "normalizedDeviation": {
+      "sourceToGame": {
+        "p95": 0.00072,
+        "p99": 0.00095,
+        "max": 0.00134
+      },
+      "gameToSource": {
+        "p95": 0.00074,
+        "p99": 0.00093,
+        "max": 0.00135
+      }
+    },
+    "yawDegrees": 0.0,
+    "reviewed": true,
+    "assetSha256": {
+      "IntakeDialScale.fbx": "af4f6ae0fc4f4f014927aea73cbdf38042a29350bc0e9e718051bead49e31122",
+      "IntakeDialScale_Albedo.png": "331471a95004c90b8a39fd72d6822931cbcee37dd12d38990701df9dcb46870e",
+      "IntakeDialScale_Normal.png": "d7621bbf8ab156909556d26e33b6e2b725f0a6309e377da42149ab82b8b8a705"
+    }
+  },
+  "PortionLadleStand": {
+    "id": "PortionLadleStand",
+    "sector": "habitat",
+    "purpose": "Issue repeatable portions at the staffed dining counter and organise the three serving measures at the meal preparation station.",
+    "rooms": [
+      "H02",
+      "H09"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.39,
+    "sourceTriangles": 16000,
+    "triangles": 4600,
+    "budget": 4601,
+    "dimensions": {
+      "length": 0.39,
+      "depth": 0.2177,
+      "height": 0.33572
+    },
+    "ratioDepthHeight": [
+      0.5582,
+      0.8608
+    ],
+    "ratioDriftFromSource": 0.00029,
+    "uv": true,
+    "textures": {
+      "Albedo": "PortionLadleStand_Albedo.png",
+      "Normal": "PortionLadleStand_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "fbx": "Props/SectorVarco/PortionLadleStand.fbx",
+    "files": [
+      "PortionLadleStand.fbx",
+      "PortionLadleStand_Albedo.png",
+      "PortionLadleStand_Normal.png"
+    ],
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/PortionLadleStand",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/PortionLadleStand",
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7998,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 4600,
+      "weldedVertices": 2298,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "normalizedDeviation": {
+      "sourceToGame": {
+        "p95": 0.00079,
+        "p99": 0.00108,
+        "max": 0.00181
+      },
+      "gameToSource": {
+        "p95": 0.00101,
+        "p99": 0.00132,
+        "max": 0.00176
+      }
+    },
+    "yawDegrees": 0.0,
+    "reviewed": true,
+    "assetSha256": {
+      "PortionLadleStand.fbx": "1f5d451254729339238aedf8b06509525c8c36b5f8ee6b8453860d19ee57b898",
+      "PortionLadleStand_Albedo.png": "28582edb243115589f220eeed3d1ca599da09c9bfbf44733ed57092cd75ef95f",
+      "PortionLadleStand_Normal.png": "3fd458395b952fc4e51be6c13a0cb8cd0634f747a0e78f14a459a91f24ac9617"
+    }
+  },
+  "LoadingDockRampPlate": {
+    "id": "LoadingDockRampPlate",
+    "sector": "factory",
+    "purpose": "Heavy steel dock plate that bridged the gap between the yard loading stand and truck beds; left propped down beside the stand after the last loading, showing the yard once moved goods by hand truck. Reads as plant equipment, not as a recent refuelling story.",
+    "rooms": [
+      "F"
+    ],
+    "support": "floor",
+    "lengthMetres": 1.22,
+    "sourceTriangles": 16000,
+    "triangles": 2400,
+    "budget": 2401,
+    "dimensions": {
+      "length": 1.22,
+      "depth": 1.00612,
+      "height": 0.11633
+    },
+    "ratioDepthHeight": [
+      0.8247,
+      0.0954
+    ],
+    "ratioDriftFromSource": 0.00029,
+    "uv": true,
+    "textures": {
+      "Albedo": "LoadingDockRampPlate_Albedo.png",
+      "Normal": "LoadingDockRampPlate_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "fbx": "Props/SectorVarco/LoadingDockRampPlate.fbx",
+    "files": [
+      "LoadingDockRampPlate.fbx",
+      "LoadingDockRampPlate_Albedo.png",
+      "LoadingDockRampPlate_Normal.png"
+    ],
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/LoadingDockRampPlate",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/LoadingDockRampPlate",
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7998,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 2400,
+      "weldedVertices": 1198,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "normalizedDeviation": {
+      "sourceToGame": {
+        "p95": 0.00057,
+        "p99": 0.00079,
+        "max": 0.00163
+      },
+      "gameToSource": {
+        "p95": 0.00062,
+        "p99": 0.00085,
+        "max": 0.0013
+      }
+    },
+    "yawDegrees": 0.0,
+    "reviewed": true,
+    "assetSha256": {
+      "LoadingDockRampPlate.fbx": "5650580e6b6c32809fae0e8c1ce8c6345d09f6ae2febaaefb11f64f2f117ea9e",
+      "LoadingDockRampPlate_Albedo.png": "2571a77d3bc7db7abf099a8e20a2168fe33566e4beedf726ff686e48ffd5670d",
+      "LoadingDockRampPlate_Normal.png": "8aabb21c5c908aa3eba0eadbd73f85801d36d977ef113d494c0118ae46692def"
+    }
+  },
+  "WorkerLunchPail": {
+    "id": "WorkerLunchPail",
+    "sector": "factory",
+    "purpose": "Closed, dented metal lunch box a line worker left on the crate the crew used as a break-time seat and table inside the hall; quiet personal evidence that people worked here. Indoor only.",
+    "rooms": [
+      "F"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.3,
+    "sourceTriangles": 16000,
+    "triangles": 5400,
+    "budget": 5401,
+    "dimensions": {
+      "length": 0.3,
+      "depth": 0.22071,
+      "height": 0.2438
+    },
+    "ratioDepthHeight": [
+      0.7357,
+      0.8127
+    ],
+    "ratioDriftFromSource": 0.00048,
+    "uv": true,
+    "textures": {
+      "Albedo": "WorkerLunchPail_Albedo.png",
+      "Normal": "WorkerLunchPail_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "fbx": "Props/SectorVarco/WorkerLunchPail.fbx",
+    "files": [
+      "WorkerLunchPail.fbx",
+      "WorkerLunchPail_Albedo.png",
+      "WorkerLunchPail_Normal.png"
+    ],
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/WorkerLunchPail",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/WorkerLunchPail",
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7908,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 5400,
+      "weldedVertices": 2608,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "normalizedDeviation": {
+      "sourceToGame": {
+        "p95": 0.00078,
+        "p99": 0.00114,
+        "max": 0.00424
+      },
+      "gameToSource": {
+        "p95": 0.00075,
+        "p99": 0.00106,
+        "max": 0.00159
+      }
+    },
+    "yawDegrees": 0.0,
+    "reviewed": true,
+    "assetSha256": {
+      "WorkerLunchPail.fbx": "cfc711876adffb0693d2dc06370f94f226c8ab7dc7675cd3b831a491747465ef",
+      "WorkerLunchPail_Albedo.png": "a07e6673d2d31f1af1eb5f3a28f060ceb48c76f0d9844974b860baf199018a0f",
+      "WorkerLunchPail_Normal.png": "7b938548e4df77d4312723f87c53f6c58c57cf7b7cae9d795c3b702fd4cd32e1"
+    }
+  },
+  "CoffeeUrn": {
+    "id": "CoffeeUrn",
+    "sector": "staff",
+    "purpose": "Shared hot-drink urn that staff refill between shifts at the serving line and the lounge snack counter.",
+    "rooms": [
+      "W01",
+      "W08"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.3,
+    "sourceTriangles": 16000,
+    "triangles": 6200,
+    "budget": 6201,
+    "dimensions": {
+      "length": 0.3,
+      "depth": 0.29632,
+      "height": 0.41468
+    },
+    "ratioDepthHeight": [
+      0.9877,
+      1.3823
+    ],
+    "ratioDriftFromSource": 0.00069,
+    "uv": true,
+    "textures": {
+      "Albedo": "CoffeeUrn_Albedo.png",
+      "Normal": "CoffeeUrn_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "fbx": "Props/SectorVarco/CoffeeUrn.fbx",
+    "files": [
+      "CoffeeUrn.fbx",
+      "CoffeeUrn_Albedo.png",
+      "CoffeeUrn_Normal.png"
+    ],
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/CoffeeUrn",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/CoffeeUrn",
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7976,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 6200,
+      "weldedVertices": 3076,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "normalizedDeviation": {
+      "sourceToGame": {
+        "p95": 0.00098,
+        "p99": 0.00133,
+        "max": 0.00206
+      },
+      "gameToSource": {
+        "p95": 0.00092,
+        "p99": 0.00128,
+        "max": 0.00197
+      }
+    },
+    "yawDegrees": 38.99999999999999,
+    "reviewed": true,
+    "assetSha256": {
+      "CoffeeUrn.fbx": "bbc91dd1f4560512cec17e98f4255c5984ad7cfa16a2e96743c43343cc5aa4c0",
+      "CoffeeUrn_Albedo.png": "ad82d9d14023bae0ec9d497041783ad6cc9f79dbef5b0b5c5ae9f9d198b16375",
+      "CoffeeUrn_Normal.png": "b35cd7847d85ec241356d6165a32741e3120aa9775a157fa774b89e0a8e1e82d"
+    }
+  },
+  "MopBucketCart": {
+    "id": "MopBucketCart",
+    "sector": "staff",
+    "purpose": "Wheeled mop bucket with wringer used to clean spills at dish return and the staff laundry.",
+    "rooms": [
+      "W03",
+      "W06"
+    ],
+    "support": "floor",
+    "lengthMetres": 0.62,
+    "sourceTriangles": 16000,
+    "triangles": 5200,
+    "budget": 5201,
+    "dimensions": {
+      "length": 0.62,
+      "depth": 0.31211,
+      "height": 0.81009
+    },
+    "ratioDepthHeight": [
+      0.5034,
+      1.3066
+    ],
+    "ratioDriftFromSource": 0.00083,
+    "uv": true,
+    "textures": {
+      "Albedo": "MopBucketCart_Albedo.png",
+      "Normal": "MopBucketCart_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "fbx": "Props/SectorVarco/MopBucketCart.fbx",
+    "files": [
+      "MopBucketCart.fbx",
+      "MopBucketCart_Albedo.png",
+      "MopBucketCart_Normal.png"
+    ],
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/MopBucketCart",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/MopBucketCart",
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7966,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 5200,
+      "weldedVertices": 2566,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "normalizedDeviation": {
+      "sourceToGame": {
+        "p95": 0.00207,
+        "p99": 0.00295,
+        "max": 0.0067
+      },
+      "gameToSource": {
+        "p95": 0.00186,
+        "p99": 0.00244,
+        "max": 0.00546
+      }
+    },
+    "yawDegrees": 0.0,
+    "reviewed": true,
+    "assetSha256": {
+      "MopBucketCart.fbx": "537c11609cefb0796f43f3a689bfdaf3ec613214c7a0f0460ab59e81b81d30e9",
+      "MopBucketCart_Albedo.png": "17f2f0e9c037620b944a87952c4162c15e16d295d4d442b174560052275df4b9",
+      "MopBucketCart_Normal.png": "dc12e7768551f2950b4f5ae9a01f47ded83201cb1721dd3aad056786043774e4"
+    }
+  },
+  "LedgerCradle": {
+    "id": "LedgerCradle",
+    "sector": "research",
+    "purpose": "Support a fragile bound original while a staff member reads or compares archive records.",
+    "rooms": [
+      "R06",
+      "R08"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.48,
+    "sourceTriangles": 16000,
+    "triangles": 2800,
+    "budget": 2801,
+    "dimensions": {
+      "length": 0.48,
+      "depth": 0.40935,
+      "height": 0.21148
+    },
+    "ratioDepthHeight": [
+      0.8528,
+      0.4406
+    ],
+    "ratioDriftFromSource": 0.00137,
+    "uv": true,
+    "textures": {
+      "Albedo": "LedgerCradle_Albedo.png",
+      "Normal": "LedgerCradle_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "fbx": "Props/SectorVarco/LedgerCradle.fbx",
+    "files": [
+      "LedgerCradle.fbx",
+      "LedgerCradle_Albedo.png",
+      "LedgerCradle_Normal.png"
+    ],
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/LedgerCradle",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/LedgerCradle",
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 7986,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 2800,
+      "weldedVertices": 1386,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "normalizedDeviation": {
+      "sourceToGame": {
+        "p95": 0.00098,
+        "p99": 0.00143,
+        "max": 0.00404
+      },
+      "gameToSource": {
+        "p95": 0.001,
+        "p99": 0.00131,
+        "max": 0.00213
+      }
+    },
+    "yawDegrees": 0.0,
+    "reviewed": true,
+    "assetSha256": {
+      "LedgerCradle.fbx": "eae7308c6910c51d85376f691afb3041d59e217f5031eedf66dc5f5778307749",
+      "LedgerCradle_Albedo.png": "1b27667570b71ae87fae577954dff8ccf45cba45c0ae76f15dceb3620ace0ddc",
+      "LedgerCradle_Normal.png": "5cc11ef29dd76731407f39310447d38c190671b8e070ab050418892ba23594ff"
+    }
+  },
+  "SlideViewer": {
+    "id": "SlideViewer",
+    "sector": "research",
+    "purpose": "Read archived photographic transparencies at the imaging desk or during a case-file review meeting.",
+    "rooms": [
+      "R05",
+      "R09"
+    ],
+    "support": "bench",
+    "lengthMetres": 0.32,
+    "sourceTriangles": 16000,
+    "triangles": 6600,
+    "budget": 6601,
+    "dimensions": {
+      "length": 0.32,
+      "depth": 0.31544,
+      "height": 0.25033
+    },
+    "ratioDepthHeight": [
+      0.9858,
+      0.7823
+    ],
+    "ratioDriftFromSource": 6e-05,
+    "uv": true,
+    "textures": {
+      "Albedo": "SlideViewer_Albedo.png",
+      "Normal": "SlideViewer_Normal.png",
+      "roughnessDefault": 1.0,
+      "metallicDefault": 0.0
+    },
+    "fbx": "Props/SectorVarco/SlideViewer.fbx",
+    "files": [
+      "SlideViewer.fbx",
+      "SlideViewer_Albedo.png",
+      "SlideViewer_Normal.png"
+    ],
+    "raw": "SourceAssets/ColonyLevel/SectorVarco/raw/SlideViewer",
+    "review": "SourceAssets/ColonyLevel/SectorVarco/review/SlideViewer",
+    "rawTopology": {
+      "triangles": 16000,
+      "weldedVertices": 8000,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "gameTopology": {
+      "triangles": 6600,
+      "weldedVertices": 3300,
+      "boundaryEdges": 0,
+      "overConnectedEdges": 0,
+      "degenerates": 0,
+      "uvLayers": 1,
+      "finiteUV": true,
+      "slotCount": 1
+    },
+    "normalizedDeviation": {
+      "sourceToGame": {
+        "p95": 0.00033,
+        "p99": 0.0005,
+        "max": 0.00785
+      },
+      "gameToSource": {
+        "p95": 0.0003,
+        "p99": 0.00045,
+        "max": 0.00081
+      }
+    },
+    "yawDegrees": 0.0,
+    "reviewed": true,
+    "assetSha256": {
+      "SlideViewer.fbx": "da03f97fdc7724ee8d6d0a88ae5a1d7fd8f3051a0d51604aee5b0b56314157a9",
+      "SlideViewer_Albedo.png": "1c60b45604aba4d0c2997bf0ce606cfe47631a0506a8db2b81a67134a8a81cfc",
+      "SlideViewer_Normal.png": "627d9537936576c270e60e5aead57608c68a2cde58bcdade2531cf431985d7b8"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "sector": "security",
+  "items": [
+    {
+      "id": "ShiftCardPunch",
+      "purpose": "A mechanical time-card punch records staff handovers at the staffed entry log desk.",
+      "rooms": [
+        "C02"
+      ],
+      "support": "bench",
+      "length": 0.34,
+      "near": "SR_CredentialStation",
+      "prompt": "One old electro-mechanical employee time-card punch for a worn underground staff office, freestanding on a counter. A single squat desk machine with rounded cast-steel shoulders, faded seafoam enamel housing, graphite base, thick card slot at the front top, one stiff ivory punch card seated halfway inside and a large mechanical lever integrated into the side. A small ivory clock face under glass near the top front, two dark simple hands, no readable letters or numerals. Modest chips on corners and a worn lever grip. Strong silhouette, compact stable flat base, functional mid-century industrial shapes. Only this single assembled object in an isolated three-quarter reference photo, slightly above front, neutral pale gray studio background, all edges visible, soft even lighting, no hands, external sign, or scenery.",
+      "nearByRoom": {
+        "C02": "SR_CredentialStation"
+      },
+      "placementNote": "C03 has a rest table and gear or boot racks, with no verified separate shift handover desk. Do not place the punch there."
+    },
+    {
+      "id": "OperatorHeadsetStand",
+      "purpose": "A worn shared communications headset left at radio and watch officer consoles between shifts.",
+      "rooms": [
+        "C04",
+        "C06"
+      ],
+      "support": "bench",
+      "length": 0.31,
+      "near": "SC_RadioDutyStation or SC_OperatorDesk_A",
+      "prompt": "One complete worn mono operator headset hanging on its own compact weighted desk stand, from a utilitarian old communications office. Broad black cushioned headband, two deep padded earcups with muted mustard-brown cap plates, short sturdy pivot boom microphone folded tight to one cup, no loose cable. Headband visibly rests over a wide saddle on a single dark metal post and an olive rectangular weighted foot. A stubby coiled cord is fixed into a groove on the weighted base. Restrained wear on the pads and foot. Compose as one stable freestanding object with a clear outer silhouette; thick joined components for a practical videogame prop. Front three-quarter view slightly from above, centered and completely visible on a pale gray studio background, diffuse light, no person, text, logo, background equipment or diagram.",
+      "nearByRoom": {
+        "C04": "SC_RadioDutyStation",
+        "C06": "SC_OperatorDesk_A"
+      }
+    }
+  ]
+}

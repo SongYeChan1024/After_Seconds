@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1780" height="1050" viewBox="0 0 1780 1050" xml:lang="ko"
+     role="img" aria-labelledby="sheet-title sheet-desc">
+  <title id="sheet-title">수용 구역과 반응실험 돔 평면도 V0.03</title>
+  <desc id="sheet-desc">제7 반응연구소의 게임용 비축척 확대도. 수용 구역 안에는 H01 현관부터 H10 세탁까지 열 곳과 좁은 통로 열 개가 있다. S-03 단독 포드는 회복실로 이어진다. 실험에 갈 때는 수용 현관에서 유일한 경계 통로를 건너 X01의 넓은 홀로 들어간다. 실험이 끝나면 직원과 함께 같은 길을 따라 수용 구역으로 돌아온다. X01에는 여러 시험 자리를 묶은 구획 세 곳과 직원 관찰 데크가 있고, 외부 연결은 H01 현관과 R01 직원 전실 두 곳뿐이다. 전실 이후 노선은 생략했다. 작성자 송예찬.</desc>
+  <defs>
+    <style>
+      text { fill: #F6EDDC; font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; }
+      .housing { fill: #D59B70; }
+      .lab { fill: #F4D47D; }
+      .staff { fill: #91D9C8; }
+      .code { font-family: Consolas, monospace; font-weight: 700; }
+      .room-code { fill: #D59B70; font-family: Consolas, monospace; font-weight: 700; font-size: 25px; }
+      .room-name { font-weight: 650; font-size: 23px; }
+      .fixture { fill: none; stroke: #D59B70; stroke-width: 1.65; stroke-linejoin: round; }
+    </style>
+    <pattern id="field-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r=".95" fill="#F6EDDC" opacity=".12"/>
+    </pattern>
+    <pattern id="deck-floor" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+      <path d="M0 0V7" stroke="#91D9C8" stroke-width="1" opacity=".22"/>
+    </pattern>
+    <path id="deck-shape" d="M-142 -125 A189 189 0 0 1 142 -125 L113 -99 A150 150 0 0 0 -113 -99Z"/>
+
+    <!-- 통로 하나가 데이터의 연결 한 쌍이다. R01 바깥의 생략 기호는 이 목록에 포함하지 않는다. -->
+    <g id="housing-routes">
+      <path id="link-H01-H02" data-from="H01" data-to="H02" d="M849 548 C741 524 703 564 545 555"/>
+      <path id="link-H01-H08" data-from="H01" data-to="H08" d="M849 548 C892 621 849 648 867 732"/>
+      <path id="link-H08-H06" data-from="H08" data-to="H06" d="M867 732 C867 789 910 794 932 883"/>
+      <path id="link-H02-H03" data-from="H02" data-to="H03" d="M545 555 C559 429 530 407 568 301"/>
+      <path id="link-H02-H04" data-from="H02" data-to="H04" d="M545 555 C414 528 393 578 246 579"/>
+      <path id="link-H02-H05" data-from="H02" data-to="H05" d="M545 555 C420 628 453 726 320 807"/>
+      <path id="link-H02-H09" data-from="H02" data-to="H09" d="M545 555 C580 668 559 755 593 837"/>
+      <path id="link-H03-H07" data-from="H03" data-to="H07" d="M568 301 C469 302 407 264 303 293"/>
+      <path id="link-H04-H10" data-from="H04" data-to="H10" d="M246 579 C191 515 183 481 129 417"/>
+      <path id="link-H07-H10" data-from="H07" data-to="H10" d="M303 293 C216 294 223 392 129 417"/>
+    </g>
+    <path id="link-H01-X01" data-from="H01" data-to="X01" d="M849 548 C1002 548 1113 548 1267 548"/>
+    <path id="link-X01-R01" data-from="X01" data-to="R01" d="M1267 548 C1395 548 1510 548 1602 548"/>
+    <g id="housing-shells">
+      <rect id="room-H01" x="773.5" y="485.5" width="151" height="125" rx="35"/>
+      <ellipse id="room-H02" cx="545" cy="555" rx="128" ry="112"/>
+      <rect id="room-H03" x="454" y="229.5" width="228" height="143" rx="48"/>
+      <rect id="room-H04" x="135" y="506" width="222" height="146" rx="49"/>
+      <rect id="room-H05" x="232" y="747.5" width="176" height="119" rx="42"/>
+      <rect id="room-H06" x="851.5" y="832.5" width="161" height="101" rx="42"/>
+      <rect id="room-H07" x="233" y="242.5" width="140" height="101" rx="35"/>
+      <rect id="room-H08" x="796.5" y="679.5" width="141" height="105" rx="36"/>
+      <rect id="room-H09" x="512.5" y="781" width="161" height="112" rx="35"/>
+      <rect id="room-H10" x="57.5" y="366" width="143" height="102" rx="33"/>
+    </g>
+    <ellipse id="room-X01" cx="1267" cy="548" rx="213" ry="213"/>
+    <rect id="room-R01" x="1528.5" y="489" width="147" height="118" rx="12"/>
+    <g id="all-shells">
+      <use xlink:href="#housing-shells"/><use xlink:href="#room-X01"/><use xlink:href="#room-R01"/>
+    </g>
+    <mask id="hallways-only" maskUnits="userSpaceOnUse" x="0" y="149" width="1780" height="805">
+      <rect x="0" y="149" width="1780" height="805" fill="white"/>
+      <use xlink:href="#all-shells" fill="black"/>
+    </mask>
+    <mask id="door-openings" maskUnits="userSpaceOnUse" x="0" y="149" width="1780" height="805">
+      <rect x="0" y="149" width="1780" height="805" fill="white"/>
+      <g fill="none" stroke="black">
+        <use xlink:href="#housing-routes" stroke-width="16"/>
+        <use xlink:href="#link-H01-X01" stroke-width="43"/>
+        <use xlink:href="#link-X01-R01" stroke-width="29"/>
+        <path d="M1602 548H1724" stroke-width="18"/>
+      </g>
+    </mask>
+    <g id="bunk">
+      <rect x="-7.5" y="-12" width="15" height="24" rx="3"/>
+      <rect x="-5" y="-9.3" width="10" height="5" rx="1.4"/><path d="M-7 2H7"/>
+    </g>
+    <g id="sleep-pod">
+      <rect x="-26" y="-9.5" width="52" height="19" rx="9.5"/>
+      <rect x="-20.5" y="-6" width="41" height="12" rx="6"/>
+      <path d="M-10 -5V5 M13 -6V6"/>
+    </g>
+    <g id="dining-table">
+      <rect x="-17" y="-9" width="34" height="18" rx="4"/>
+      <path d="M-13 -13H-4 M4 -13H13 M-13 13H-4 M4 13H13" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g id="basin"><rect x="-7" y="-5" width="14" height="10" rx="3"/><path d="M0 -7V-2"/></g>
+    <g id="washer"><rect x="-7" y="-7" width="14" height="14" rx="2"/><circle r="4.3"/></g>
+    <g id="test-station" fill="none" stroke="#F4D47D" stroke-linejoin="round">
+      <circle r="29" stroke-width="1.8" stroke-dasharray="53 7"/>
+      <rect x="-12" y="-17" width="24" height="34" rx="6" stroke-width="1.7"/>
+      <path d="M-8 -9H8 M-8 10H8 M-17 -6H-12 M12 -6H17 M-17 6H-12 M12 6H17" stroke-width="1.6"/>
+    </g>
+  </defs>
+
+  <rect width="1780" height="1050" fill="#142124"/>
+  <g id="heading">
+    <path d="M54 37H91" stroke="#D59B70" stroke-width="4"/>
+    <text x="105" y="44" class="housing" font-size="20" font-weight="650" letter-spacing="1.2">애프터 세컨즈</text>
+    <text x="256" y="44" font-size="20">/　제7 반응연구소</text>
+    <text x="50" y="112" font-size="54" font-weight="800" letter-spacing="-2.3">수용 구역과 반응실험 돔 평면도<tspan dx="20" class="code housing" font-size="28" letter-spacing="0">V0.03</tspan></text>
+    <text x="1728" y="74" text-anchor="end" font-size="25" font-weight="700">구역 확대도</text>
+    <text x="1728" y="109" text-anchor="end" class="staff" font-size="19">게임용 공간 제안　·　비축척</text>
+    <path d="M54 141H1728" stroke="#F6EDDC" stroke-opacity=".38"/>
+  </g>
+  <rect x="40" y="158" width="1700" height="788" fill="url(#field-dots)"/>
+  <path d="M54 180V161H73 M1709 161H1728V180 M54 927V946H73 M1709 946H1728V927"
+        fill="none" stroke="#F6EDDC" stroke-opacity=".38" stroke-width="1.6"/>
+
+  <g id="zone-labels" font-size="23" font-weight="700">
+    <path d="M77 196H110" stroke="#D59B70" stroke-width="4"/>
+    <text x="123" y="203" class="housing">실험체 수용 구역</text>
+    <path d="M1081 273H1114" stroke="#F4D47D" stroke-width="4"/>
+    <text x="1127" y="280" class="lab">반응실험 구역</text>
+    <path d="M1516 408H1549" stroke="#91D9C8" stroke-width="4"/>
+    <text x="1562" y="415" class="staff">직원 구역</text>
+  </g>
+
+  <g id="passages" fill="none" mask="url(#hallways-only)">
+    <use xlink:href="#housing-routes" stroke="#D59B70" stroke-width="20"/>
+    <use xlink:href="#housing-routes" stroke="#142124" stroke-width="16"/>
+    <use xlink:href="#housing-routes" stroke="#D59B70" stroke-width="16" opacity=".10"/>
+    <use xlink:href="#link-H01-X01" stroke="#F4D47D" stroke-width="48"/>
+    <use xlink:href="#link-H01-X01" stroke="#142124" stroke-width="43"/>
+    <use xlink:href="#link-H01-X01" stroke="#F4D47D" stroke-width="43" opacity=".10"/>
+    <use xlink:href="#link-X01-R01" stroke="#91D9C8" stroke-width="34"/>
+    <use xlink:href="#link-X01-R01" stroke="#142124" stroke-width="29"/>
+    <use xlink:href="#link-X01-R01" stroke="#91D9C8" stroke-width="29" opacity=".15"/>
+  </g>
+  <use xlink:href="#all-shells" fill="#142124"/>
+  <use xlink:href="#housing-shells" fill="#D59B70" opacity=".11"/>
+  <use xlink:href="#room-X01" fill="#F4D47D" opacity=".11"/>
+  <use xlink:href="#room-R01" fill="#91D9C8" opacity=".17"/>
+  <g id="walls" mask="url(#door-openings)" fill="none">
+    <use xlink:href="#housing-shells" stroke="#D59B70" stroke-width="3"/>
+    <ellipse cx="545" cy="555" rx="119" ry="103" stroke="#D59B70" stroke-opacity=".45" stroke-width="1.3"/>
+    <use xlink:href="#room-X01" stroke="#F4D47D" stroke-width="5.5"/>
+    <circle cx="1267" cy="548" r="202" stroke="#F4D47D" stroke-opacity=".7" stroke-width="1.7"/>
+    <use xlink:href="#room-R01" stroke="#91D9C8" stroke-width="3"/>
+  </g>
+  <g id="housing-rooms" text-anchor="middle">
+    <g id="label-H01" transform="translate(849 548)">
+      <text y="-22" class="room-code">H01</text>
+      <text y="9" class="room-name">현관</text>
+      <path class="fixture" d="M-33 34H-13 M13 34H33 M-33 40H-13 M13 40H33"/>
+    </g>
+    <g id="label-H02" transform="translate(545 555)">
+      <text y="-32" class="room-code">H02</text>
+      <text y="6" font-size="31" font-weight="750">실험체 식당</text>
+      <g class="fixture"><use xlink:href="#dining-table" transform="translate(-57 42)"/><use xlink:href="#dining-table" transform="translate(0 42)"/><use xlink:href="#dining-table" transform="translate(57 42)"/></g>
+    </g>
+    <g id="label-H03" transform="translate(568 301)">
+      <text y="-22" class="room-code">H03</text>
+      <text y="9" class="room-name">동숙소</text>
+      <g class="fixture"><use xlink:href="#bunk" transform="translate(-68 36)"/><use xlink:href="#bunk" transform="translate(-34 36)"/><use xlink:href="#bunk" transform="translate(0 36)"/><use xlink:href="#bunk" transform="translate(34 36)"/><use xlink:href="#bunk" transform="translate(68 36)"/></g>
+    </g>
+    <g id="label-H04" transform="translate(246 579)">
+      <text y="-22" class="room-code">H04</text>
+      <text y="9" class="room-name">서숙소</text>
+      <g class="fixture"><use xlink:href="#bunk" transform="translate(-68 36)"/><use xlink:href="#bunk" transform="translate(-34 36)"/><use xlink:href="#bunk" transform="translate(0 36)"/><use xlink:href="#bunk" transform="translate(34 36)"/><use xlink:href="#bunk" transform="translate(68 36)"/></g>
+    </g>
+    <g id="label-H05" transform="translate(320 807)">
+      <text y="-22" class="room-code">H05</text>
+      <text y="9" class="room-name">소숙소</text>
+      <g class="fixture"><use xlink:href="#bunk" transform="translate(-19 29)"/><use xlink:href="#bunk" transform="translate(19 29)"/></g>
+    </g>
+    <g id="label-H06" transform="translate(932 883)">
+      <text y="-16" class="room-code">H06</text>
+      <text y="8" font-size="19" font-weight="650">S-03 단독 포드</text>
+      <g class="fixture"><use xlink:href="#sleep-pod" transform="translate(0 25)"/></g>
+    </g>
+    <g id="label-H07" transform="translate(303 293)">
+      <text y="-16" class="room-code">H07</text>
+      <text y="8" class="room-name">세면</text>
+      <g class="fixture"><use xlink:href="#basin" transform="translate(-19 25)"/><use xlink:href="#basin" transform="translate(0 25)"/><use xlink:href="#basin" transform="translate(19 25)"/></g>
+    </g>
+    <g id="label-H08" transform="translate(867 732)">
+      <text y="-16" class="room-code">H08</text>
+      <text y="8" class="room-name">회복</text>
+      <g class="fixture"><use xlink:href="#bunk" transform="translate(-16 26) rotate(90)"/><use xlink:href="#bunk" transform="translate(16 26) rotate(90)"/></g>
+    </g>
+    <g id="label-H09" transform="translate(593 837)">
+      <text y="-16" class="room-code">H09</text>
+      <text y="8" class="room-name">배식 준비</text>
+      <g class="fixture"><rect x="-34" y="23" width="68" height="11" rx="2"/><path d="M-14 23V34 M12 23V34"/><circle cx="-24" cy="29" r="3"/></g>
+    </g>
+    <g id="label-H10" transform="translate(129 417)">
+      <text y="-16" class="room-code">H10</text>
+      <text y="8" class="room-name">세탁</text>
+      <g class="fixture"><use xlink:href="#washer" transform="translate(-18 27)"/><use xlink:href="#washer" transform="translate(0 27)"/><use xlink:href="#washer" transform="translate(18 27)"/></g>
+    </g>
+  </g>
+
+  <g id="experiment-hall" transform="translate(1267 548)" text-anchor="middle">
+    <!-- 데크와 시험 자리는 모두 X01의 단일 외벽 안에 둔다. -->
+    <g id="observer-deck">
+      <use xlink:href="#deck-shape" fill="#91D9C8" fill-opacity=".17" stroke="#91D9C8" stroke-width="1.8"/>
+      <use xlink:href="#deck-shape" fill="url(#deck-floor)" stroke="none"/>
+      <path d="M142 -125 Q184 -79 189 -26 L175 -23 Q169 -72 132 -116Z"
+            fill="#91D9C8" fill-opacity=".13" stroke="#91D9C8" stroke-width="1.35"/>
+      <text y="-158" class="staff" font-size="20" font-weight="650">직원 관찰 데크</text>
+    </g>
+    <text y="-63" class="code lab" font-size="34">X01</text>
+    <text y="-16" font-size="36" font-weight="780">대형 반응실험 돔</text>
+    <text y="14" class="lab" font-size="19" font-weight="550">공동 실험홀</text>
+    <g id="test-places">
+      <use id="station-west" xlink:href="#test-station" transform="translate(-86 80) rotate(-14)"/>
+      <use id="station-center" xlink:href="#test-station" transform="translate(0 99)"/>
+      <use id="station-east" xlink:href="#test-station" transform="translate(86 80) rotate(14)"/>
+    </g>
+    <text y="157" class="lab" font-size="18">시험 구획 · 여러 자리</text>
+  </g>
+  <g id="staff-vestibule" transform="translate(1602 548)" text-anchor="middle">
+    <text y="-7" class="code staff" font-size="28">R01</text>
+    <text y="24" class="room-name">직원 전실</text>
+  </g>
+  <g id="omitted-network">
+    <path d="M1676 538H1726 M1676 558H1726" fill="none" stroke="#91D9C8" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M1696 534L1688 562 M1708 534L1700 562" fill="none" stroke="#142124" stroke-width="6"/>
+    <path d="M1696 534L1688 562 M1708 534L1700 562" fill="none" stroke="#91D9C8" stroke-width="2"/>
+    <text x="1726" y="638" text-anchor="end" class="staff" font-size="17">이후 노선 생략</text>
+  </g>
+
+  <!-- 같은 넓은 통로의 두 방향. 물리적인 통로를 추가하지 않는다. -->
+  <g id="daily-route" text-anchor="middle">
+    <text x="990" y="507" class="lab" font-size="19" font-weight="650">실험 이동</text>
+    <path d="M936 539H1042 M1034 531L1042 539L1034 547"
+          fill="none" stroke="#F4D47D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1042 557H936 M944 550L936 557L944 564"
+          fill="none" stroke="#D59B70" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="990" y="601" class="housing" font-size="19" font-weight="650">동행 귀환</text>
+  </g>
+  <g id="routine-note">
+    <path d="M1155 835H1200" stroke="#F4D47D" stroke-width="3"/>
+    <text x="1155" y="871" font-size="23" font-weight="650">실험을 마치면</text>
+    <text x="1155" y="905" font-size="21">직원과 함께 같은 길로 수용 현관까지 돌아온다.</text>
+  </g>
+
+  <g id="legend">
+    <path d="M54 960H1728" stroke="#F6EDDC" stroke-opacity=".38"/>
+    <text x="54" y="1017" font-size="23" font-weight="750">범례</text>
+    <path d="M149 989V1023" stroke="#F6EDDC" stroke-opacity=".32"/>
+    <g transform="translate(212 1008)">
+      <path d="M-16 0H16" stroke="#D59B70" stroke-width="12"/><path d="M-16 0H16" stroke="#142124" stroke-width="8"/>
+      <text x="31" y="7" font-size="21">수용 구역</text>
+    </g>
+    <g transform="translate(459 1008)">
+      <circle r="13" fill="none" stroke="#F4D47D" stroke-width="2.5"/><circle r="9" fill="none" stroke="#F4D47D"/>
+      <text x="31" y="7" font-size="21">실험 구역</text>
+    </g>
+    <g transform="translate(704 1008)">
+      <rect x="-14" y="-10" width="28" height="20" rx="3" fill="none" stroke="#91D9C8" stroke-width="2.5"/>
+      <text x="31" y="7" font-size="21">직원 구역</text>
+    </g>
+    <g transform="translate(958 1008)">
+      <use xlink:href="#bunk" class="fixture"/>
+      <text x="24" y="7" font-size="21">침상</text>
+    </g>
+    <g transform="translate(1157 1008)">
+      <use xlink:href="#dining-table" class="fixture"/>
+      <text x="32" y="7" font-size="21">식탁</text>
+    </g>
+    <g transform="translate(1368 1008)">
+      <use xlink:href="#sleep-pod" class="fixture"/>
+      <text x="42" y="7" font-size="21">단독 포드</text>
+    </g>
+  </g>
+</svg>

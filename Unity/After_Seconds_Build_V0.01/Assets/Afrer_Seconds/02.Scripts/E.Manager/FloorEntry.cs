@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 #region 의사코드
 // 층이 시작하면 출구·도착 표식을 모으고 공통 씬의 플레이어를 경비와 승강기에 연결한다.
@@ -26,13 +25,6 @@ public sealed class FloorEntry : MonoBehaviour
     private FloorPassage[] passages;
 
     private void Awake() => passages = GetComponentsInChildren<FloorPassage>();
-
-    private void Start()
-    {
-        // 레벨 디자이너가 B5만 열고 재생할 때도 빌드와 같은 공통 씬을 사용한다.
-        if (!SceneManager.GetSceneByPath(SceneFlow.RootPath).isLoaded)
-            SceneManager.LoadSceneAsync(SceneFlow.RootPath, LoadSceneMode.Additive);
-    }
 
     public void BindPlayer(PlayerMotor player, SceneFlow owner, bool facilityAlert = false)
     {

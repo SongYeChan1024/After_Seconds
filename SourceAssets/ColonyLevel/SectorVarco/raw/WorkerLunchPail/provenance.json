@@ -1,0 +1,38 @@
+{
+  "asset": "WorkerLunchPail",
+  "region": "factory",
+  "source": "VARCO 3D",
+  "workspaceTier": "CREATOR",
+  "flowId": "e40ced43-5d79-4a5e-a1df-811f8d7c068e",
+  "executionId": "26d423ed-a056-4b24-9e20-a47ac16a242b",
+  "sharedBatchEstimatePoints": 1000,
+  "imageModel": "nano-banana-pro",
+  "licenseSetting": "PRIVATE",
+  "sourceNodes": {
+    "TextInput": "05d9addb-7fca-42a1-9dcb-5711dd222f98",
+    "GenerateImage": "bd112ea3-3445-4c16-8acd-826a127d1492",
+    "Generate3D": "06da5ae8-0b29-4979-81c5-ed33ac171e7d"
+  },
+  "meshTaskId": "d147fa2c-d53d-46b4-9bb6-e88b7f0faaf4",
+  "purpose": "Dented metal lunch box a line worker left behind at the end of a shift; personal evidence on the stalled belt inside (belt end, clear of the bird nest at belt centre) and on the steel skid at the yard loading stand.",
+  "placementRoomIds": [
+    "F"
+  ],
+  "support": "bench",
+  "targetLongestDimensionMetres": 0.3,
+  "referenceFile": "reference.png",
+  "referenceSha256": "e094cae4f92c3dc3e98f22131d8f092298cb855560dea61697202cb424f2b6a0",
+  "originalFile": "result.glb",
+  "originalBytes": 7207896,
+  "originalSha256": "2e987cac3eae70a253b54d7b38130c60a2eff7f6c403e01c3f151880954e20fd",
+  "triangles": 16000,
+  "embeddedImages": 2,
+  "materialTextureInputs": [
+    {
+      "albedo": 0,
+      "normal": 1,
+      "metallicRoughness": null,
+      "occlusion": null
+    }
+  ]
+}

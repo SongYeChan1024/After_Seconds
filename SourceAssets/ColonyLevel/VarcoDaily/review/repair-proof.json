@@ -1,0 +1,246 @@
+{
+  "items": [
+    {
+      "id": "Duffel",
+      "target": "2600",
+      "rawTopology": {
+        "triangles": 16000,
+        "weldedVertices": 7982,
+        "boundaryEdges": 0,
+        "boundaryLength": 0,
+        "overConnectedEdges": 0,
+        "degenerates": 0,
+        "uvLayers": 1,
+        "finiteUV": true,
+        "slotCount": 1
+      },
+      "gameTopology": {
+        "triangles": 2600,
+        "weldedVertices": 1282,
+        "boundaryEdges": 0,
+        "boundaryLength": 0,
+        "overConnectedEdges": 0,
+        "degenerates": 0,
+        "uvLayers": 1,
+        "finiteUV": true,
+        "slotCount": 1
+      },
+      "dimensions": [
+        0.5799999833106995,
+        0.5691332817077637,
+        0.3612681031227112
+      ],
+      "yaw": -15.5,
+      "textures": {
+        "Albedo": "Duffel_Albedo.png",
+        "Normal": "Duffel_Normal.png",
+        "roughnessDefault": 1.0,
+        "metallicDefault": 0.0
+      },
+      "sourceDimensions": [
+        0.5799999833106995,
+        0.570054829120636,
+        0.3631300926208496
+      ],
+      "fbxValidation": {
+        "triangles": 2600,
+        "slotCount": 1,
+        "finiteNormals": true,
+        "unitNormals": true,
+        "uvCount": 1,
+        "uvArea": 1.0968095740449257,
+        "bottomCenter": [
+          0.0,
+          -1.4901161193847656e-08,
+          7.299207460675916e-09
+        ],
+        "fbxSha256": "fc84d12f7e7d4331b915e3da06f4ab74ccbe4b79a0ea009882c46729b5e5fc35",
+        "metaSha256BeforeImport": "4f663a3a9570b95a04818522085b55288c2ebd084b3e81e65087bb85d081df33",
+        "weldedBoundaryEdges": 0,
+        "weldedNonManifoldEdges": 0,
+        "postImportFaceCountDelta": 0
+      },
+      "sameExistingMaps": {
+        "Duffel_Albedo.png": true,
+        "Duffel_Normal.png": true
+      },
+      "assetGuid": "63791e30a9e4112448f3d7331b864298",
+      "method": "Weld identical positions before constrained surface reduction; keep corner UVs and original texture assets."
+    },
+    {
+      "id": "WashCaddy",
+      "target": "6200",
+      "rawTopology": {
+        "triangles": 16000,
+        "weldedVertices": 7582,
+        "boundaryEdges": 0,
+        "boundaryLength": 0,
+        "overConnectedEdges": 0,
+        "degenerates": 0,
+        "uvLayers": 1,
+        "finiteUV": true,
+        "slotCount": 1
+      },
+      "gameTopology": {
+        "triangles": 6198,
+        "weldedVertices": 2679,
+        "boundaryEdges": 0,
+        "boundaryLength": 0,
+        "overConnectedEdges": 0,
+        "degenerates": 0,
+        "uvLayers": 1,
+        "finiteUV": true,
+        "slotCount": 1
+      },
+      "dimensions": [
+        0.35999998450279236,
+        0.29800450801849365,
+        0.2499866783618927
+      ],
+      "yaw": 0.0,
+      "textures": {
+        "Albedo": "WashCaddy_Albedo.png",
+        "Normal": "WashCaddy_Normal.png",
+        "roughnessDefault": 1.0,
+        "metallicDefault": 0.0
+      },
+      "sourceDimensions": [
+        0.35999998450279236,
+        0.2987988591194153,
+        0.24990686774253845
+      ],
+      "fbxValidation": {
+        "triangles": 6198,
+        "slotCount": 1,
+        "finiteNormals": true,
+        "unitNormals": true,
+        "uvCount": 1,
+        "uvArea": 1.3261442205103826,
+        "bottomCenter": [
+          0.0,
+          1.4901161193847656e-08,
+          6.823278830836443e-09
+        ],
+        "fbxSha256": "1b7a9579156e3724bfa682c78193f81255860a1ee1c5c449230b4814982c7749",
+        "metaSha256BeforeImport": "d7a41c5bd801a8221031a4acc5d4bf11e66a09c3fa52c5a4eb24240f492fb4af",
+        "weldedBoundaryEdges": 0,
+        "weldedNonManifoldEdges": 0,
+        "postImportFaceCountDelta": 0
+      },
+      "sameExistingMaps": {
+        "WashCaddy_Albedo.png": true,
+        "WashCaddy_Normal.png": true
+      },
+      "assetGuid": "2fedd03ed66f31a4b94fd401b5de9e6e",
+      "method": "Weld identical positions, single-step reduction from the original topology, remove one isolated collapsed double-sided triangle in a brush before FBX export.",
+      "silhouetteSweep": {
+        "views": 7,
+        "minimumGrid": 69,
+        "columns": [
+          "triangles",
+          "minimumSilhouetteIoU",
+          "depthError95OfLongestAxis"
+        ],
+        "candidates": [
+          [
+            3200,
+            0.96822,
+            0.019
+          ],
+          [
+            4600,
+            0.98557,
+            0.0072
+          ],
+          [
+            6200,
+            0.99111,
+            0.004
+          ],
+          [
+            8000,
+            0.99382,
+            0.0026
+          ],
+          [
+            10000,
+            0.99532,
+            0.0017
+          ],
+          [
+            12000,
+            0.99672,
+            0.001
+          ]
+        ]
+      }
+    },
+    {
+      "id": "MeterCase",
+      "target": "2600",
+      "rawTopology": {
+        "triangles": 16000,
+        "weldedVertices": 7972,
+        "boundaryEdges": 0,
+        "boundaryLength": 0,
+        "overConnectedEdges": 0,
+        "degenerates": 0,
+        "uvLayers": 1,
+        "finiteUV": true,
+        "slotCount": 1
+      },
+      "gameTopology": {
+        "triangles": 2600,
+        "weldedVertices": 1272,
+        "boundaryEdges": 0,
+        "boundaryLength": 0,
+        "overConnectedEdges": 0,
+        "degenerates": 0,
+        "uvLayers": 1,
+        "finiteUV": true,
+        "slotCount": 1
+      },
+      "dimensions": [
+        0.4399999976158142,
+        0.3893447518348694,
+        0.4631269574165344
+      ],
+      "yaw": 0.0,
+      "textures": {
+        "Albedo": "MeterCase_Albedo.png",
+        "Normal": "MeterCase_Normal.png",
+        "roughnessDefault": 1.0,
+        "metallicDefault": 0.0
+      },
+      "sourceDimensions": [
+        0.4399999976158142,
+        0.3906307816505432,
+        0.46316662430763245
+      ],
+      "fbxValidation": {
+        "triangles": 2600,
+        "slotCount": 1,
+        "finiteNormals": true,
+        "unitNormals": true,
+        "uvCount": 1,
+        "uvArea": 1.186226324054303,
+        "bottomCenter": [
+          7.450580596923828e-09,
+          7.450580596923828e-09,
+          1.1235780306151355e-08
+        ],
+        "fbxSha256": "69cd6d75841e388f8678cd2ad1ee7578878c4bb54fa7eae6b0feb98a3a41fe14",
+        "metaSha256BeforeImport": "8a1edb9a70062799725bed81192488d824732170b7173523fbb4e1dd1155cc32",
+        "weldedBoundaryEdges": 0,
+        "weldedNonManifoldEdges": 0,
+        "postImportFaceCountDelta": 0
+      },
+      "sameExistingMaps": {
+        "MeterCase_Albedo.png": true,
+        "MeterCase_Normal.png": true
+      },
+      "assetGuid": "e8c8655bb027eea48a336fe36c5ba182",
+      "method": "Weld identical positions before constrained surface reduction; keep corner UVs and original texture assets."
+    }
+  ]
+}

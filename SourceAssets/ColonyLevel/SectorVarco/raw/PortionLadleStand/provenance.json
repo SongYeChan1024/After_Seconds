@@ -1,0 +1,39 @@
+{
+  "asset": "PortionLadleStand",
+  "region": "habitat",
+  "source": "VARCO 3D",
+  "workspaceTier": "CREATOR",
+  "flowId": "e40ced43-5d79-4a5e-a1df-811f8d7c068e",
+  "executionId": "764b4052-a6b7-4278-97f7-4b98c2f2a42a",
+  "sharedBatchEstimatePoints": 500,
+  "imageModel": "nano-banana-pro",
+  "licenseSetting": "PRIVATE",
+  "sourceNodes": {
+    "TextInput": "05ad5e3b-2ee1-4280-b668-01d6e2e9111d",
+    "GenerateImage": "39157d84-d5b6-4195-ad98-abb728c1608f",
+    "Generate3D": "80e90f3f-8e00-45ef-95c5-6e0045289de7"
+  },
+  "meshTaskId": "f5808f40-3bd7-49df-9107-2c08b9ee2002",
+  "purpose": "Issue repeatable portions at the staffed dining counter and organise the three serving measures at the meal preparation station.",
+  "placementRoomIds": [
+    "H02",
+    "H09"
+  ],
+  "support": "bench",
+  "targetLongestDimensionMetres": 0.39,
+  "referenceFile": "reference.png",
+  "referenceSha256": "c0b8cedeae58465c82a5c2a8af4a3a898576339ed023c2f66b3dc0ee329b653d",
+  "originalFile": "result.glb",
+  "originalBytes": 6398212,
+  "originalSha256": "903937a7534fac556e62ce1c312797e1bae34d7b0a03e7d3c9dcd93c9f6f9781",
+  "triangles": 16000,
+  "embeddedImages": 2,
+  "materialTextureInputs": [
+    {
+      "albedo": 0,
+      "normal": 1,
+      "metallicRoughness": null,
+      "occlusion": null
+    }
+  ]
+}

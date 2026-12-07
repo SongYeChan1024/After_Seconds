@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1600" height="1060" viewBox="0 0 1600 1060" xml:lang="ko"
+     role="img" aria-labelledby="sheet-title sheet-description">
+  <title id="sheet-title">수용동에서 지상까지 · 탈출 경로 게임 단면도 V0.03</title>
+  <desc id="sheet-description">애프터 세컨즈의 비축척 게임 단면 제안이다. 가장 깊은 H06 S-03 단독포드에서 출발해 H08 회복, 좁은 외길인 H01 수용현관을 지나 대형 반응실험홀 X01에 들어간다. X01에는 여러 시험 자리와 관찰석, 내부 단차가 있고 통로는 H01과 R01 두 개뿐이다. 이어 R01 직원전실, 가장 큰 중앙 보안동 C01, C02 지하출입을 거쳐 지상 F 폐공장의 문 하나로 외부에 나간다. 수용동의 외부 연결은 H01과 X01 사이 하나뿐이며 천장이 뚫린 지름길은 없다. 실제 시설의 치수나 시공 사양을 나타내지 않는다. 작성자 송예찬.</desc>
+  <defs>
+    <style>
+      text { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; fill: #F6EDDC; }
+      .code { font-family: "Consolas", monospace; font-weight: 700; }
+      .title { font-size: 34px; font-weight: 700; }
+      .sub { font-size: 18px; fill: #F6EDDC; opacity: .8; }
+      .name { font-size: 22px; font-weight: 700; }
+      .small { font-size: 16px; font-weight: 500; }
+      .tiny { font-size: 14px; font-weight: 500; }
+      .och { fill: #C9954C; } .gold { fill: #E9C46A; } .teal { fill: #4FB3A9; } .lav { fill: #B8A6E6; }
+      .dome-och { fill: #142124; stroke: #C9954C; stroke-width: 3.5; }
+      .dome-gold { fill: #142124; stroke: #E9C46A; stroke-width: 4.5; }
+      .dome-teal { fill: #142124; stroke: #4FB3A9; stroke-width: 3.5; }
+      .dome-lav { fill: #142124; stroke: #B8A6E6; stroke-width: 4.5; }
+      .floor { stroke: #F6EDDC; stroke-width: 3; }
+      .tube-wall { fill: none; stroke: #F6EDDC; stroke-opacity: .22; stroke-width: 40; stroke-linecap: round; }
+      .tube-in { fill: none; stroke: #142124; stroke-width: 30; stroke-linecap: round; }
+      .route { fill: none; stroke: #F6EDDC; stroke-width: 4; stroke-linecap: round; marker-end: url(#arrow); }
+      .eye { stroke: #F6EDDC; stroke-width: 1.4; stroke-dasharray: 3 3; opacity: .7; }
+      .step { fill: #F6EDDC; }
+      .stepn { fill: #142124; font-size: 15px; font-weight: 700; text-anchor: middle; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#F6EDDC"/>
+    </marker>
+    <pattern id="soil" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.1" fill="#F6EDDC" opacity=".16"/>
+    </pattern>
+    <linearGradient id="depth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6EDDC" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".35"/>
+    </linearGradient>
+    <!-- 사람 실루엣: 원점이 발, 키 약 38, 눈높이 y=-32 -->
+    <g id="human">
+      <circle cx="0" cy="-33" r="5.5"/>
+      <path d="M-6 -26 Q0 -28 6 -26 L7 -12 L4 -12 L3.5 0 H0.8 L0 -11 L-0.8 0 H-3.5 L-4 -12 L-7 -12 Z"/>
+    </g>
+  </defs>
+
+  <!-- 배경 · 지하 깊이 단서 -->
+  <rect width="1600" height="1060" fill="#142124"/>
+  <rect x="0" y="260" width="1600" height="700" fill="url(#depth)"/>
+  <rect x="0" y="260" width="1600" height="700" fill="url(#soil)"/>
+  <g fill="none" stroke="#F6EDDC" stroke-opacity=".08" stroke-width="2">
+    <path d="M0 420 C400 410 900 440 1600 415"/>
+    <path d="M0 600 C500 590 1000 620 1600 598"/>
+    <path d="M0 780 C450 770 1050 800 1600 776"/>
+  </g>
+  <line x1="0" y1="260" x2="1600" y2="260" class="floor"/>
+  <!-- 깊이 자 -->
+  <g>
+    <line x1="24" y1="268" x2="24" y2="940" stroke="#F6EDDC" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="34" y="288" class="tiny">지표</text>
+    <text x="52" y="558" class="tiny" transform="rotate(-90 52 558)" text-anchor="middle">깊을수록 어둡게</text>
+  </g>
+
+  <!-- 제목 · 범례(지상 하늘 영역) -->
+  <text x="40" y="58" class="title">수용동에서 지상까지 · 탈출 경로 게임 단면도 V0.03</text>
+  <text x="40" y="90" class="sub">H06 단독포드 → H08 → H01 → X01 → R01 → C01 → C02 → F → 외부 · 게임용 비축척 · 블록아웃 검토용 제안</text>
+  <g transform="translate(40 128)">
+    <rect x="0" y="0" width="1290" height="100" rx="10" fill="#142124" stroke="#F6EDDC" stroke-opacity=".35"/>
+    <rect x="18" y="20" width="26" height="18" rx="4" class="och"/><text x="52" y="35" class="small">수용 (H)</text>
+    <rect x="160" y="20" width="26" height="18" rx="4" class="gold"/><text x="194" y="35" class="small">실험 (X)</text>
+    <rect x="302" y="20" width="26" height="18" rx="4" class="teal"/><text x="336" y="35" class="small">직원 (R)</text>
+    <rect x="444" y="20" width="26" height="18" rx="4" class="lav"/><text x="478" y="35" class="small">보안 (C)</text>
+    <line x1="600" y1="29" x2="660" y2="29" class="route"/><text x="676" y="35" class="small">탈출 동선(번호 = 지나는 순서)</text>
+    <line x1="938" y1="29" x2="988" y2="29" class="tube-wall" style="stroke-width:24"/><line x1="938" y1="29" x2="988" y2="29" class="tube-in" style="stroke-width:16"/>
+    <text x="1004" y="35" class="small">굽으며 오르내리는 통로</text>
+    <use xlink:href="#human" x="18" y="88" fill="#F6EDDC"/>
+    <text x="48" y="80" class="small">사람 실루엣: 크기 비교 · 점선은 눈높이</text>
+    <use xlink:href="#human" transform="translate(396 88) scale(.72)" fill="#F6EDDC" opacity=".45"/>
+    <text x="414" y="80" class="small">작고 흐린 실루엣·자리 = 홀 안쪽(멀리)</text>
+    <text x="760" y="80" class="small">낮은 시험 바닥에서 관찰 데크가 올려다보인다</text>
+  </g>
+
+  <!-- 통로(관) -->
+  <g id="tubes" fill="none">
+    <path id="p1" d="M130 884 C200 884 230 846 300 834"/>
+    <path id="p2" d="M300 834 C350 846 400 774 455 774"/>
+    <path id="p4" d="M940 714 C968 714 985 684 1015 684"/>
+    <path id="p5" d="M1015 684 C1052 687 1073 754 1098 718 S1119 608 1150 584"/>
+    <path id="p6" d="M1330 584 C1430 584 1400 404 1470 404"/>
+    <path id="p7" d="M1470 404 C1552 400 1552 280 1480 244"/>
+  </g>
+  <g>
+    <use xlink:href="#p1" class="tube-wall" style="stroke-width:32"/><use xlink:href="#p2" class="tube-wall" style="stroke-width:32"/>
+    <use xlink:href="#p4" class="tube-wall"/><use xlink:href="#p5" class="tube-wall"/>
+    <use xlink:href="#p6" class="tube-wall"/><use xlink:href="#p7" class="tube-wall"/>
+    <use xlink:href="#p1" class="tube-in" style="stroke-width:24"/><use xlink:href="#p2" class="tube-in" style="stroke-width:24"/>
+    <use xlink:href="#p4" class="tube-in"/><use xlink:href="#p5" class="tube-in"/>
+    <use xlink:href="#p6" class="tube-in"/><use xlink:href="#p7" class="tube-in"/>
+    <!-- H01–X01: 좁은 외길 -->
+    <path d="M455 774 C500 774 520 784 572 784" fill="none" stroke="#C9954C" stroke-width="20" stroke-opacity=".55" stroke-linecap="round"/>
+    <path d="M455 774 C500 774 520 784 572 784" fill="none" stroke="#142124" stroke-width="13" stroke-linecap="round"/>
+  </g>
+
+  <!-- 수용동 외피: 닫힌 천장, 바깥 연결은 H01–X01 하나 -->
+  <path d="M60 950 V790 Q60 700 170 700 H430 Q525 700 525 760 V950 Z" fill="#C9954C" fill-opacity=".06" stroke="#C9954C" stroke-width="3"/>
+  <rect x="519" y="764" width="12" height="22" fill="#142124"/>
+  <text x="72" y="690" class="name" style="fill:#C9954C">수용동</text>
+  <text x="150" y="690" class="small" style="fill:#C9954C">닫힌 천장 · 바깥 연결은 H01–X01 한 곳</text>
+
+  <!-- H06 S-03 단독포드 (가장 깊음) -->
+  <g>
+    <path d="M58 900 A72 62 0 0 1 202 900 Z" class="dome-och"/>
+    <line x1="58" y1="900" x2="202" y2="900" class="floor"/>
+    <rect x="80" y="856" width="30" height="44" rx="13" fill="none" stroke="#C9954C" stroke-width="2.5"/>
+    <use xlink:href="#human" x="85" y="898" fill="#C9954C"/>
+    <line x1="74" y1="866" x2="116" y2="866" class="eye"/>
+    <text x="130" y="922" text-anchor="middle" class="code" style="font-size:20px;fill:#C9954C">H06<tspan style="font-family:&quot;Noto Sans KR&quot;,&quot;Malgun Gothic&quot;,sans-serif;font-size:15px;font-weight:500;fill:#F6EDDC"> · 가장 깊음</tspan></text>
+    <text x="130" y="943" text-anchor="middle" class="small">S-03 단독포드</text>
+    <circle cx="170" cy="858" r="13" class="step"/><text x="170" y="863" class="stepn">1</text>
+  </g>
+
+  <!-- H08 회복 -->
+  <g>
+    <path d="M222 850 A78 66 0 0 1 378 850 Z" class="dome-och"/>
+    <line x1="222" y1="850" x2="378" y2="850" class="floor"/>
+    <rect x="245" y="832" width="46" height="12" rx="3" fill="none" stroke="#C9954C" stroke-width="2.5"/>
+    <line x1="250" y1="844" x2="250" y2="850" stroke="#C9954C" stroke-width="2.5"/><line x1="286" y1="844" x2="286" y2="850" stroke="#C9954C" stroke-width="2.5"/>
+    <text x="300" y="876" text-anchor="middle" class="code" style="font-size:20px;fill:#C9954C">H08</text>
+    <text x="300" y="897" text-anchor="middle" class="small">회복</text>
+    <circle cx="340" cy="806" r="13" class="step"/><text x="340" y="811" class="stepn">2</text>
+  </g>
+
+  <!-- H01 수용현관 -->
+  <g>
+    <path d="M397 790 A58 58 0 0 1 513 790 Z" class="dome-och"/>
+    <line x1="397" y1="790" x2="513" y2="790" class="floor"/>
+    <use xlink:href="#human" x="420" y="788" fill="#4FB3A9" opacity=".85"/>
+    <text x="455" y="816" text-anchor="middle" class="code" style="font-size:20px;fill:#C9954C">H01</text>
+    <text x="455" y="837" text-anchor="middle" class="small">수용현관</text>
+    <circle cx="482" cy="752" r="13" class="step"/><text x="482" y="757" class="stepn">3</text>
+  </g>
+  <text x="533" y="826" class="tiny" style="fill:#C9954C">좁은 외길</text>
+  <text x="533" y="844" class="tiny" style="fill:#C9954C">(한 사람 폭)</text>
+
+  <!-- X01 대형 반응실험홀 -->
+  <g>
+    <path d="M550 800 A210 300 0 0 1 970 800 Z" class="dome-gold"/>
+    <path d="M550 800 A210 300 0 0 1 970 800 Z" fill="#E9C46A" fill-opacity=".06"/>
+    <line x1="550" y1="800" x2="970" y2="800" class="floor"/>
+    <!-- 내부 단차: 시험 바닥 → 경사 → 높은 바닥 -->
+    <path d="M790 800 L850 730 H964 V800 Z" fill="#E9C46A" fill-opacity=".22" stroke="#E9C46A" stroke-width="2.5"/>
+    <!-- 안쪽 줄 시험 자리(멀리) -->
+    <g opacity=".42" fill="none" stroke="#E9C46A" stroke-width="2">
+      <rect x="610" y="762" width="24" height="28"/><rect x="660" y="762" width="24" height="28"/><rect x="710" y="762" width="24" height="28"/><rect x="760" y="762" width="24" height="28"/>
+    </g>
+    <use xlink:href="#human" transform="translate(672 790) scale(.7)" fill="#C9954C" opacity=".45"/>
+    <!-- 앞줄 시험 자리 -->
+    <g fill="none" stroke="#E9C46A" stroke-width="2.5">
+      <rect x="586" y="752" width="34" height="48"/><rect x="644" y="752" width="34" height="48"/><rect x="702" y="752" width="34" height="48"/><rect x="760" y="752" width="28" height="48"/>
+    </g>
+    <use xlink:href="#human" x="593" y="798" fill="#C9954C"/>
+    <use xlink:href="#human" x="709" y="798" fill="#C9954C"/>
+    <!-- 관찰석: 높은 데크와 유리 -->
+    <path d="M578 660 H690" stroke="#E9C46A" stroke-width="4"/>
+    <line x1="690" y1="612" x2="690" y2="660" stroke="#E9C46A" stroke-width="5" stroke-opacity=".8"/>
+    <use xlink:href="#human" x="616" y="658" fill="#E9C46A"/>
+    <use xlink:href="#human" x="650" y="658" fill="#E9C46A"/>
+    <line x1="605" y1="626" x2="700" y2="626" class="eye"/>
+    <path d="M700 628 L760 750" stroke="#E9C46A" stroke-width="1.6" stroke-dasharray="4 5" opacity=".7"/>
+    <use xlink:href="#human" x="944" y="730" fill="#E9C46A" opacity=".9"/>
+    <text x="760" y="560" text-anchor="middle" class="code" style="font-size:34px;fill:#E9C46A">X01</text>
+    <text x="760" y="592" text-anchor="middle" class="name">대형 반응실험홀</text>
+    <text x="634" y="606" text-anchor="middle" class="tiny" style="fill:#E9C46A">관찰석</text>
+    <text x="905" y="766" text-anchor="middle" class="tiny" style="fill:#E9C46A">높은 바닥</text>
+    <text x="605" y="822" class="small" style="fill:#E9C46A">다수의 시험 자리(앞줄·안쪽 줄)</text>
+    <text x="905" y="846" text-anchor="middle" class="small" style="fill:#E9C46A">내부 단차·경사</text>
+    <text x="700" y="870" text-anchor="middle" class="small">X01 통로는 H01·R01 두 곳뿐</text>
+    <circle cx="560" cy="742" r="13" class="step"/><text x="560" y="747" class="stepn">4</text>
+  </g>
+
+  <!-- R01 직원전실 -->
+  <g>
+    <path d="M963 700 A52 50 0 0 1 1067 700 Z" class="dome-teal"/>
+    <line x1="963" y1="700" x2="1067" y2="700" class="floor"/>
+    <use xlink:href="#human" x="1028" y="698" fill="#4FB3A9"/>
+    <text x="1015" y="726" text-anchor="middle" class="code" style="font-size:20px;fill:#4FB3A9">R01</text>
+    <text x="1015" y="747" text-anchor="middle" class="small">직원전실</text>
+    <circle cx="982" cy="664" r="13" class="step"/><text x="982" y="669" class="stepn">5</text>
+  </g>
+
+  <!-- C01 중앙 보안동 -->
+  <g>
+    <path d="M1085 600 A165 230 0 0 1 1415 600 Z" class="dome-lav"/>
+    <path d="M1085 600 A165 230 0 0 1 1415 600 Z" fill="#B8A6E6" fill-opacity=".07"/>
+    <line x1="1085" y1="600" x2="1415" y2="600" class="floor"/>
+    <line x1="1250" y1="370" x2="1250" y2="394" stroke="#B8A6E6" stroke-width="3"/>
+    <path d="M1182 394 H1318 L1308 438 H1192 Z" fill="#142124" stroke="#B8A6E6" stroke-width="2.5"/>
+    <path d="M1182 394 L1192 438" stroke="#B8A6E6" stroke-width="7"/><path d="M1318 394 L1308 438" stroke="#B8A6E6" stroke-width="7"/>
+    <text x="1250" y="424" text-anchor="middle" class="tiny" style="fill:#B8A6E6">관제실</text>
+    <text x="1250" y="490" text-anchor="middle" class="code" style="font-size:34px;fill:#B8A6E6">C01</text>
+    <text x="1250" y="522" text-anchor="middle" class="name">중앙 보안동</text>
+    <use xlink:href="#human" x="1170" y="598" fill="#B8A6E6"/>
+    <use xlink:href="#human" x="1318" y="598" fill="#B8A6E6"/>
+    <use xlink:href="#human" transform="translate(1262 590) scale(.7)" fill="#B8A6E6" opacity=".45"/>
+    <line x1="1160" y1="566" x2="1200" y2="566" class="eye"/>
+    <text x="1250" y="624" text-anchor="middle" class="small">가장 큰 중앙 허브 · 사람과 비교한 높이</text>
+    <circle cx="1112" cy="548" r="13" class="step"/><text x="1112" y="553" class="stepn">6</text>
+  </g>
+
+  <!-- C02 지하출입 -->
+  <g>
+    <path d="M1415 420 A55 50 0 0 1 1525 420 Z" class="dome-lav"/>
+    <line x1="1415" y1="420" x2="1525" y2="420" class="floor"/>
+    <use xlink:href="#human" x="1436" y="418" fill="#B8A6E6"/>
+    <text x="1470" y="446" text-anchor="middle" class="code" style="font-size:20px;fill:#B8A6E6">C02</text>
+    <text x="1470" y="467" text-anchor="middle" class="small">지하출입</text>
+    <circle cx="1418" cy="388" r="13" class="step"/><text x="1418" y="393" class="stepn">7</text>
+  </g>
+
+  <!-- F 폐공장과 외부 -->
+  <g>
+    <path d="M1360 260 V150 L1395 124 V150 L1430 124 V150 L1465 124 V150 L1540 150 V260 Z" fill="#142124" stroke="#F6EDDC" stroke-width="3"/>
+    <rect x="1534" y="214" width="12" height="46" fill="#F6EDDC"/>
+    <use xlink:href="#human" x="1500" y="258" fill="#F6EDDC"/>
+    <text x="1430" y="186" text-anchor="middle" class="name">F 폐공장</text>
+    <text x="1430" y="208" text-anchor="middle" class="tiny">지상 · 위장</text>
+    <text x="1572" y="206" text-anchor="middle" class="name" style="font-size:20px">외부</text>
+    <circle cx="1388" cy="236" r="13" class="step"/><text x="1388" y="241" class="stepn">8</text>
+    <circle cx="1574" cy="240" r="13" class="step"/><text x="1574" y="245" class="stepn">9</text>
+  </g>
+
+  <!-- 탈출 동선 -->
+  <g>
+    <use xlink:href="#p1" class="route"/>
+    <use xlink:href="#p2" class="route"/>
+    <path d="M455 774 C500 774 520 784 572 784" class="route"/>
+    <path d="M572 784 H780 C810 784 830 714 860 714 H938" class="route"/>
+    <use xlink:href="#p4" class="route"/>
+    <use xlink:href="#p5" class="route"/>
+    <path d="M1150 584 H1328" class="route"/>
+    <use xlink:href="#p6" class="route"/>
+    <use xlink:href="#p7" class="route" style="marker-end:none"/>
+    <path d="M1480 244 H1560" class="route"/>
+  </g>
+
+  <!-- 하단 주석 -->
+  <g class="small" style="font-size:16px">
+    <text x="40" y="986">· 수용동(H06·H08·H01)에서 바깥으로 나가는 길은 H01–X01 하나뿐이다. X01의 통로도 H01과 R01 둘뿐이며, 천장이 뚫린 지름길은 두지 않는다.</text>
+    <text x="40" y="1012">· 오르내림은 층을 한 칸씩 쌓지 않고 굽은 경사 통로와 X01 안의 단차로 표현했다. 지상으로 나가는 문은 F의 문 하나다.</text>
+    <text x="40" y="1040" style="fill:#F6EDDC;opacity:.75">게임용 비축척 시각 도안 · 높이·폭·경사는 플레이 전 가안이며 실제 시설의 치수나 시공 사양이 아니다 · 작성자 송예찬 · 2026-12-07</text>
+  </g>
+</svg>

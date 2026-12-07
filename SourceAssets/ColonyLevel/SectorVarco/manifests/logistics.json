@@ -1,0 +1,37 @@
+{
+    "sector":  "logistics",
+    "items":  [
+                  {
+                      "id":  "CargoStrapReel",
+                      "purpose":  "A partly used coil of woven cargo webbing links the receiving clerk and order-picking bench.",
+                      "rooms":  [
+                                    "P01",
+                                    "P02"
+                                ],
+                      "support":  "bench",
+                      "length":  0.36,
+                      "near":  "P01 Receiving clerk window 1, P02 Order picking bench 1",
+                      "prompt":  "Single compact industrial cargo webbing reel in a low, heavy folded steel bench cradle. One partly used roll of faded ochre flat woven strap, a short blunt loose end tucked back under the roll, side plates with scuffed dark enamel, one carry loop. Ordinary warehouse hand tool. Photoreal isolated product 3/4 view with all edges visible, realistic fabric weave and rubbed contact points. Neutral studio background, no scene, no room, no text, no labels or logos.",
+                      "nearByRoom":  {
+                                         "P01":  "OD_ReceivingInspection",
+                                         "P02":  "BS_PackingBench"
+                                     }
+                  },
+                  {
+                      "id":  "FastenerSortPan",
+                      "purpose":  "A shallow divided repair pan keeps parts from disassembled service equipment together between maintenance and battery service benches.",
+                      "rooms":  [
+                                    "P04",
+                                    "P06"
+                                ],
+                      "support":  "bench",
+                      "length":  0.32,
+                      "near":  "P04 Motor teardown bench 1, P06 Battery test bench 1; use maintenance worktops",
+                      "prompt":  "Single compact workshop parts sorting pan, shallow pressed steel tray with three asymmetric rounded wells, magnetic dark rubber base, a few large dull washers and two brass bushings resting deep in separate wells, minor oily fingerprints and worn folded rim, no handles. Photoreal isolated product 3/4 view, whole object, genuine utilitarian proportions. Plain neutral studio background, no room, no text, no labels or logos.",
+                      "nearByRoom":  {
+                                         "P04":  "BC_MaintenanceBench",
+                                         "P06":  "LB_ElectronicsBench"
+                                     }
+                  }
+              ]
+}

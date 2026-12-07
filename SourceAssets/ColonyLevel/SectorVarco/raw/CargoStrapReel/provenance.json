@@ -1,0 +1,39 @@
+{
+  "asset": "CargoStrapReel",
+  "region": "logistics",
+  "source": "VARCO 3D",
+  "workspaceTier": "CREATOR",
+  "flowId": "e40ced43-5d79-4a5e-a1df-811f8d7c068e",
+  "executionId": "37e9b2f2-6664-4e70-bc30-8b6b10b38049",
+  "sharedBatchEstimatePoints": 1000,
+  "imageModel": "nano-banana-pro",
+  "licenseSetting": "PRIVATE",
+  "sourceNodes": {
+    "TextInput": "8fa50da6-64cb-4ce0-9b7b-837f14a5c048",
+    "GenerateImage": "4b8e36a4-6fd2-47fb-b114-3a7b8d802498",
+    "Generate3D": "69b01d72-5086-43bc-8596-dc02412567e6"
+  },
+  "meshTaskId": "ed8084cd-a4b8-473a-9716-3bfeac177f2d",
+  "purpose": "A partly used coil of woven cargo webbing links the receiving clerk and order-picking bench.",
+  "placementRoomIds": [
+    "P01",
+    "P02"
+  ],
+  "support": "bench",
+  "targetLongestDimensionMetres": 0.36,
+  "referenceFile": "reference.png",
+  "referenceSha256": "aaeaf600e51516c8075ed4acaed08b2d1dd1273ad08c8b9ce6706039b47c0fa6",
+  "originalFile": "result.glb",
+  "originalBytes": 8827004,
+  "originalSha256": "edfdf14807e53559e32c86208467dd52f37b0bfa97e9eda220567e0beca4b77c",
+  "triangles": 16000,
+  "embeddedImages": 2,
+  "materialTextureInputs": [
+    {
+      "albedo": 0,
+      "normal": 1,
+      "metallicRoughness": null,
+      "occlusion": null
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+    "rooms":  [
+                  {
+                      "id":  "H01",
+                      "group":  "Intake waiting with personal belongings",
+                      "anchor":  "B4/BX_EscortBench.fbx",
+                      "floor":  "B5/S1_PersonalBox.fbx",
+                      "top":  "B4/Pickup_Clipboard.fbx",
+                      "count":  2,
+                      "table":  false
+                  },
+                  {
+                      "id":  "H02",
+                      "group":  "Communal meal seating",
+                      "anchor":  "B1/BL_DiningSet.fbx",
+                      "floor":  "B5/RD_MealTransportCart.fbx",
+                      "top":  "B5/MealTray.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "H03",
+                      "group":  "Bedside grooming desk",
+                      "anchor":  "B5/S1_LivingDesk.fbx",
+                      "floor":  "B5/S1_Slippers.fbx",
+                      "top":  "B5/S1_HygieneKit.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "H04",
+                      "group":  "Spare bed with personal box",
+                      "anchor":  "B5/RD_LivingBed.fbx",
+                      "floor":  "B5/S1_PersonalBox.fbx",
+                      "top":  "B5/Pickup_WaterBottle.fbx",
+                      "count":  3,
+                      "table":  false
+                  },
+                  {
+                      "id":  "H05",
+                      "group":  "Night writing desk",
+                      "anchor":  "B5/LivingDesk.fbx",
+                      "floor":  "Common/P13_LogisticsTote_B5_L1.fbx",
+                      "top":  "B1/Pickup_ResearchNotebook.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "H06",
+                      "group":  "Observer note station",
+                      "anchor":  "1F/F1_InspectionCounter.fbx",
+                      "floor":  "Common/P07_SealedWasteBin_B5_L1.fbx",
+                      "top":  "B4/Pickup_Stopwatch.fbx",
+                      "count":  1,
+                      "table":  true
+                  },
+                  {
+                      "id":  "H07",
+                      "group":  "Changing bench and used linen",
+                      "anchor":  "B5/RD_DeconChangeBench.fbx",
+                      "floor":  "B5/SF_LinenReturnCart.fbx",
+                      "top":  "B5/S1_HygieneKit.fbx",
+                      "count":  2,
+                      "table":  false
+                  },
+                  {
+                      "id":  "H08",
+                      "group":  "Recovery bedside care",
+                      "anchor":  "B5/RD_MedicalBed.fbx",
+                      "floor":  "B5/RD_VitalCart.fbx",
+                      "top":  "B5/Pickup_MetalCup.fbx",
+                      "count":  2,
+                      "table":  false
+                  },
+                  {
+                      "id":  "H09",
+                      "group":  "Tray portioning counter",
+                      "anchor":  "1F/FD_KitchenCounter.fbx",
+                      "floor":  "B5/RD_SealedSupplyCrates.fbx",
+                      "top":  "B5/MealTraySet.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "H10",
+                      "group":  "Linen folding and tagging",
+                      "anchor":  "B4/BX_ProtocolTable.fbx",
+                      "floor":  "B5/SF_LinenReturnCart.fbx",
+                      "top":  "B3/Pickup_Labeler.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "X01",
+                      "group":  "Trial preparation bench",
+                      "anchor":  "B5/CP_LabBench.fbx",
+                      "floor":  "Common/LP_SampleTrolley.fbx",
+                      "top":  "B4/Pickup_TestRemote.fbx",
+                      "count":  5,
+                      "table":  true
+                  },
+                  {
+                      "id":  "W01",
+                      "group":  "Staff meal tables",
+                      "anchor":  "B1/BL_DiningSet.fbx",
+                      "floor":  "Common/P07_SealedWasteBin_B5_L1.fbx",
+                      "top":  "B5/Pickup_MetalCup.fbx",
+                      "count":  5,
+                      "table":  true
+                  },
+                  {
+                      "id":  "W02",
+                      "group":  "Kitchen tray assembly",
+                      "anchor":  "1F/FD_KitchenCounter.fbx",
+                      "floor":  "B5/RD_MealTransportCart.fbx",
+                      "top":  "B5/MealTray.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "W03",
+                      "group":  "Cutlery sorting sink",
+                      "anchor":  "B5/CP_WashBench.fbx",
+                      "floor":  "Common/P13_LogisticsTote_B5_L1.fbx",
+                      "top":  "B5/Pickup_Spoon.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "W04",
+                      "group":  "Shared writing desk",
+                      "anchor":  "B5/RD_LivingDesk.fbx",
+                      "floor":  "B5/S1_PersonalBox.fbx",
+                      "top":  "Common/Pickup_DocumentFolder.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "W05",
+                      "group":  "Night shift sleeping bed",
+                      "anchor":  "B5/RD_LivingBed.fbx",
+                      "floor":  "B5/S1_Slippers.fbx",
+                      "top":  "Common/Pickup_Flashlight.fbx",
+                      "count":  3,
+                      "table":  false
+                  },
+                  {
+                      "id":  "W06",
+                      "group":  "Laundry waiting bench",
+                      "anchor":  "1F/FD_Bench.fbx",
+                      "floor":  "B5/RD_LinenRack.fbx",
+                      "top":  "B5/S1_HygieneKit.fbx",
+                      "count":  2,
+                      "table":  false
+                  },
+                  {
+                      "id":  "W07",
+                      "group":  "Triage desk",
+                      "anchor":  "B5/LivingDesk.fbx",
+                      "floor":  "Common/P07_SealedWasteBin_B5_L1.fbx",
+                      "top":  "B3/Pickup_Thermometer.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "W08",
+                      "group":  "Off-duty lounge seating",
+                      "anchor":  "B1/BL_LoungeSofa.fbx",
+                      "floor":  "B5/S1_PersonalBox.fbx",
+                      "top":  "B5/Pickup_Pager.fbx",
+                      "count":  3,
+                      "table":  false
+                  },
+                  {
+                      "id":  "R01",
+                      "group":  "Badge desk paperwork",
+                      "anchor":  "1F/F1_InspectionCounter.fbx",
+                      "floor":  "1F/FD_OfficeChair.fbx",
+                      "top":  "Common/Pickup_DocumentFolder.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "R02",
+                      "group":  "Bench sample preparation",
+                      "anchor":  "B4/LC_SensorPrepBench.fbx",
+                      "floor":  "B4/LC_PhysiologyCart.fbx",
+                      "top":  "B3/Pickup_SampleCanister.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "R03",
+                      "group":  "Sample logging and sealing",
+                      "anchor":  "B3/BS_PackingBench.fbx",
+                      "floor":  "Common/P13_LogisticsTote.fbx",
+                      "top":  "B3/Pickup_Labeler.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "R04",
+                      "group":  "Freezer temperature check",
+                      "anchor":  "1F/FD_InspectionCounter.fbx",
+                      "floor":  "B5/RD_SealedSupplyCrates.fbx",
+                      "top":  "B3/Pickup_Thermometer.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "R05",
+                      "group":  "Image annotation desk",
+                      "anchor":  "B4/LC_SignalAnalysisBench.fbx",
+                      "floor":  "1F/FD_OfficeChair.fbx",
+                      "top":  "B4/Pickup_Clipboard.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "R06",
+                      "group":  "Record reading table",
+                      "anchor":  "B5/LivingDesk.fbx",
+                      "floor":  "1F/F1_FileCabinet.fbx",
+                      "top":  "B1/Pickup_ResearchNotebook.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "R07",
+                      "group":  "Rack maintenance cart",
+                      "anchor":  "B4/LC_ElectronicsBench.fbx",
+                      "floor":  "1F/FD_CableReel.fbx",
+                      "top":  "Common/Pickup_UsbDrive.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "R08",
+                      "group":  "Archive sorting table",
+                      "anchor":  "B4/BX_ProtocolTable.fbx",
+                      "floor":  "1F/FD_HandTruck.fbx",
+                      "top":  "Common/Pickup_DataShard.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "R09",
+                      "group":  "Meeting side table",
+                      "anchor":  "B1/BL_ConferenceTable.fbx",
+                      "floor":  "1F/F1_OfficeChair.fbx",
+                      "top":  "B5/Pickup_WaterBottle.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "C01",
+                      "group":  "Guard waiting bench",
+                      "anchor":  "B5/RD_WaitingBench.fbx",
+                      "floor":  "Common/P07_SealedWasteBin.fbx",
+                      "top":  "",
+                      "count":  6,
+                      "table":  false
+                  },
+                  {
+                      "id":  "C02",
+                      "group":  "Bag search table",
+                      "anchor":  "1F/F1_InspectionCounter.fbx",
+                      "floor":  "1F/FD_ShippingCage.fbx",
+                      "top":  "1F/F1_ShippingRecord.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "C03",
+                      "group":  "Off-shift tea break",
+                      "anchor":  "1F/F1_KitchenCounter.fbx",
+                      "floor":  "B5/S1_PersonalBox.fbx",
+                      "top":  "B5/Pickup_MetalCup.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "C04",
+                      "group":  "Radio check bench",
+                      "anchor":  "B4/LC_TestChamberBench.fbx",
+                      "floor":  "1F/F1_ScrapBin.fbx",
+                      "top":  "1F/F1_HandRadio.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "C05",
+                      "group":  "Kit issue counter",
+                      "anchor":  "1F/FD_KitchenCounter.fbx",
+                      "floor":  "1F/F1_Locker.fbx",
+                      "top":  "Common/Pickup_SecurityBaton.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "C06",
+                      "group":  "Shift log desk",
+                      "anchor":  "B4/LC_MetrologyIsland.fbx",
+                      "floor":  "1F/FD_OfficeChair.fbx",
+                      "top":  "B5/Pickup_Pager.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P01",
+                      "group":  "Receiving paperwork",
+                      "anchor":  "1F/F1_InspectionCounter.fbx",
+                      "floor":  "1F/F1_CrateLoad_A.fbx",
+                      "top":  "1F/Pickup_PackingTape.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P02",
+                      "group":  "Order picking",
+                      "anchor":  "B3/BS_PackingBench.fbx",
+                      "floor":  "1F/FD_HandTruck.fbx",
+                      "top":  "B4/LB_RecordKit.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P03",
+                      "group":  "Food lot sampling",
+                      "anchor":  "1F/FD_KitchenCounter.fbx",
+                      "floor":  "B5/OD_NutritionTransferCart.fbx",
+                      "top":  "B5/MealTray.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P04",
+                      "group":  "Motor repair bench",
+                      "anchor":  "1F/FD_MotorBench.fbx",
+                      "floor":  "1F/FD_ToolCart.fbx",
+                      "top":  "B2/Pickup_Wrench.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P05",
+                      "group":  "Switchboard reading",
+                      "anchor":  "B5/LivingDesk.fbx",
+                      "floor":  "Common/LP_WorkLight.fbx",
+                      "top":  "B2/Pickup_VoltageMeter.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P06",
+                      "group":  "Battery testing",
+                      "anchor":  "B4/LC_ElectrodePrepBench.fbx",
+                      "floor":  "B4/LC_AcquisitionCart.fbx",
+                      "top":  "B4/Pickup_HandMeter.fbx",
+                      "count":  2,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P07",
+                      "group":  "Water sample check",
+                      "anchor":  "B4/LC_OpticalCalibrationBench.fbx",
+                      "floor":  "Common/P07_SealedWasteBin.fbx",
+                      "top":  "Common/P05_SampleCanister.fbx",
+                      "count":  3,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P08",
+                      "group":  "Filter change prep",
+                      "anchor":  "B2/BC_MaintenanceBench.fbx",
+                      "floor":  "B2/BC_ToolTrolley.fbx",
+                      "top":  "B2/Pickup_Screwdriver.fbx",
+                      "count":  4,
+                      "table":  true
+                  },
+                  {
+                      "id":  "P09",
+                      "group":  "Linen fold and return",
+                      "anchor":  "1F/FD_Bench.fbx",
+                      "floor":  "B5/RD_LinenReturnCart.fbx",
+                      "top":  "B5/BedLinen.fbx",
+                      "count":  2,
+                      "table":  false
+                  },
+                  {
+                      "id":  "P10",
+                      "group":  "Waste seal check",
+                      "anchor":  "B4/LC_ElectronicsBench.fbx",
+                      "floor":  "1F/F1_ScrapBin.fbx",
+                      "top":  "B3/Pickup_SealTape.fbx",
+                      "count":  2,
+                      "table":  true
+                  }
+              ]
+}

@@ -1,0 +1,39 @@
+{
+  "asset": "CoffeeUrn",
+  "region": "staff",
+  "source": "VARCO 3D",
+  "workspaceTier": "CREATOR",
+  "flowId": "e40ced43-5d79-4a5e-a1df-811f8d7c068e",
+  "executionId": "26d423ed-a056-4b24-9e20-a47ac16a242b",
+  "sharedBatchEstimatePoints": 1000,
+  "imageModel": "nano-banana-pro",
+  "licenseSetting": "PRIVATE",
+  "sourceNodes": {
+    "TextInput": "214faa8c-2e67-489f-a067-77427977ab37",
+    "GenerateImage": "9ec6ad94-6bd8-4f1d-b605-06ecc4929070",
+    "Generate3D": "665b0749-64e5-4023-ac9e-4822a3a9d720"
+  },
+  "meshTaskId": "ec16cc52-ae64-4451-8ae6-3f066d086503",
+  "purpose": "Shared hot-drink urn that staff refill between shifts at the serving line, the kitchen prep counter and the lounge table.",
+  "placementRoomIds": [
+    "W01",
+    "W08"
+  ],
+  "support": "bench",
+  "targetLongestDimensionMetres": 0.3,
+  "referenceFile": "reference.png",
+  "referenceSha256": "e31bae00f9390833dea422ed86649990f1555b6eae5d2456153cf715f1c2a3b1",
+  "originalFile": "result.glb",
+  "originalBytes": 7452932,
+  "originalSha256": "784fdd02f92c4c7c9ab2d5d27fa2dafb2bb326b75a8f22afe6d587b5a991cbe8",
+  "triangles": 16000,
+  "embeddedImages": 2,
+  "materialTextureInputs": [
+    {
+      "albedo": 0,
+      "normal": 1,
+      "metallicRoughness": null,
+      "occlusion": null
+    }
+  ]
+}

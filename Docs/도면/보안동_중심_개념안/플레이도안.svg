@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1040" width="1800" height="1040" font-family="'Malgun Gothic','Noto Sans KR',sans-serif">
+  <title>수용에서 직원 세계까지 · 플레이 도안 V0.03</title>
+  <desc>S-03 1인칭 3컷 제안. 컷1 H02 피험자 전용 식당의 같은 식판 회상과 지금의 H06 포드 배식. 컷2 좁은 H01 수용현관에서 넓은 X01 대형 반응실험홀로 들어서며 복수 시험자리와 흔적 목격. 컷3 평소 복귀하던 H01 반대편 R01 직원전실을 처음 건너 R02 분석실 또는 C01 보안동으로 첫 분기. X01 출입은 H01·R01 두 곳뿐. 작성 송예찬, 2026-12-07.</desc>
+  <defs>
+    <marker id="arT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3FB8A8"/></marker>
+    <marker id="arV" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#B8A6E8"/></marker>
+    <radialGradient id="gold"><stop offset="0" stop-color="#E8C24A" stop-opacity="0.45"/><stop offset="1" stop-color="#E8C24A" stop-opacity="0"/></radialGradient>
+    <clipPath id="panel"><rect width="560" height="640"/></clipPath>
+  </defs>
+
+  <rect width="1800" height="1040" fill="#142124"/>
+  <text x="40" y="70" font-size="40" font-weight="700" fill="#F6EDDC">수용에서 직원 세계까지 · 플레이 도안 V0.03</text>
+  <text x="40" y="106" font-size="20" fill="#F6EDDC" fill-opacity="0.8">S-03의 눈높이로 본 세 장면 · 1인칭 · 제안</text>
+  <text x="1760" y="106" font-size="16" fill="#F6EDDC" fill-opacity="0.6" text-anchor="end">작성 송예찬 · 2026-12-07 · 배치·수치 미확정</text>
+
+  <!-- ===== 컷 1 : H02 회상 + H06 지금 ===== -->
+  <g transform="translate(40,140)">
+    <g clip-path="url(#panel)">
+      <rect width="560" height="640" fill="#142124"/>
+      <!-- 실내 투시 (소실점 280,250) -->
+      <g stroke="#C8963E" stroke-opacity="0.45" stroke-width="1.5">
+        <line x1="0" y1="0" x2="200" y2="190"/><line x1="560" y1="0" x2="360" y2="190"/>
+        <line x1="0" y1="640" x2="200" y2="300"/><line x1="560" y1="640" x2="360" y2="300"/>
+      </g>
+      <rect x="200" y="190" width="160" height="110" fill="#C8963E" fill-opacity="0.12" stroke="#C8963E" stroke-width="2"/>
+      <rect x="215" y="262" width="130" height="16" fill="#C8963E" fill-opacity="0.5"/>
+      <text x="280" y="226" font-size="15" fill="#C8963E" text-anchor="middle">배식 카운터</text>
+      <!-- 긴 식탁 두 줄 -->
+      <polygon points="20,470 130,470 232,320 197,320" fill="#C8963E" fill-opacity="0.18" stroke="#C8963E" stroke-width="2"/>
+      <polygon points="540,470 430,470 328,320 363,320" fill="#C8963E" fill-opacity="0.18" stroke="#C8963E" stroke-width="2"/>
+      <!-- 함께 먹는 사람들과 같은 식판 -->
+      <g fill="#F6EDDC" fill-opacity="0.22" stroke="#F6EDDC" stroke-width="2">
+        <circle cx="52" cy="405" r="16"/><path d="M24 452 Q52 420 80 452"/>
+        <circle cx="140" cy="366" r="12"/><path d="M119 400 Q140 376 161 400"/>
+        <circle cx="186" cy="336" r="9"/><path d="M170 361 Q186 344 202 361"/>
+        <circle cx="508" cy="405" r="16"/><path d="M480 452 Q508 420 536 452"/>
+        <circle cx="420" cy="366" r="12"/><path d="M399 400 Q420 376 441 400"/>
+        <circle cx="374" cy="336" r="9"/><path d="M358 361 Q374 344 390 361"/>
+      </g>
+      <g fill="#C8963E">
+        <rect x="70" y="448" width="34" height="12"/><rect x="152" y="396" width="24" height="8"/><rect x="200" y="358" width="16" height="6"/>
+        <rect x="456" y="448" width="34" height="12"/><rect x="384" y="396" width="24" height="8"/><rect x="344" y="358" width="16" height="6"/>
+      </g>
+      <!-- 내 손과 내 식판 -->
+      <polygon points="150,560 410,560 440,640 120,640" fill="#C8963E"/>
+      <g stroke="#142124" stroke-width="3"><line x1="240" y1="566" x2="232" y2="640"/><line x1="320" y1="566" x2="328" y2="640"/><line x1="140" y1="600" x2="420" y2="600"/></g>
+      <g fill="#F6EDDC" fill-opacity="0.25" stroke="#F6EDDC" stroke-width="2">
+        <path d="M108 640 Q112 580 150 572 L162 600 Q140 610 140 640 Z"/>
+        <path d="M452 640 Q448 580 410 572 L398 600 Q420 610 420 640 Z"/>
+      </g>
+      <text x="24" y="40" font-size="24" font-weight="700" fill="#C8963E" stroke="#142124" stroke-width="6" paint-order="stroke">회상 · H02 피험자 전용 식당</text>
+      <text x="24" y="520" font-size="20" font-weight="700" fill="#F6EDDC" stroke="#142124" stroke-width="6" paint-order="stroke">모두 같은 식판</text>
+      <!-- 삽입: 지금 H06 포드 배식 -->
+      <g transform="translate(370,60)">
+        <rect width="172" height="128" fill="#142124" stroke="#C8963E" stroke-width="3"/>
+        <g stroke="#F6EDDC" stroke-opacity="0.35"><line x1="30" y1="0" x2="30" y2="128"/><line x1="86" y1="0" x2="86" y2="128"/><line x1="142" y1="0" x2="142" y2="128"/></g>
+        <rect x="46" y="70" width="80" height="26" fill="#142124" stroke="#F6EDDC" stroke-width="2"/>
+        <rect x="58" y="78" width="56" height="12" fill="#C8963E"/>
+        <text x="86" y="24" font-size="16" font-weight="700" fill="#F6EDDC" text-anchor="middle">지금 · H06</text>
+        <text x="86" y="118" font-size="14" fill="#C8963E" text-anchor="middle">S-03만 포드 배식구</text>
+      </g>
+    </g>
+    <rect width="560" height="640" fill="none" stroke="#C8963E" stroke-width="3" stroke-dasharray="14 8"/>
+  </g>
+
+  <!-- ===== 컷 2 : H01 → X01 ===== -->
+  <g transform="translate(620,140)">
+    <g clip-path="url(#panel)">
+      <rect width="560" height="640" fill="#142124"/>
+      <!-- 문 너머 X01 (소실점 280,330) -->
+      <ellipse cx="280" cy="380" rx="260" ry="150" fill="url(#gold)"/>
+      <line x1="110" y1="330" x2="450" y2="330" stroke="#E8C24A" stroke-opacity="0.5" stroke-dasharray="6 6"/>
+      <g stroke="#E8C24A" stroke-opacity="0.35" stroke-width="1.5">
+        <line x1="280" y1="330" x2="110" y2="600"/><line x1="280" y1="330" x2="195" y2="600"/>
+        <line x1="280" y1="330" x2="365" y2="600"/><line x1="280" y1="330" x2="450" y2="600"/>
+        <path d="M110 200 Q280 120 450 200" fill="none"/>
+        <path d="M110 260 Q280 210 450 260" fill="none"/>
+      </g>
+      <!-- 복수 시험자리 -->
+      <g fill="none" stroke="#E8C24A" stroke-width="3">
+        <ellipse cx="175" cy="525" rx="52" ry="13"/><ellipse cx="385" cy="505" rx="46" ry="12"/>
+        <ellipse cx="225" cy="425" rx="30" ry="7"/><ellipse cx="340" cy="415" rx="28" ry="7"/>
+        <ellipse cx="282" cy="372" rx="18" ry="4"/>
+      </g>
+      <g stroke="#E8C24A" stroke-width="3">
+        <line x1="175" y1="525" x2="175" y2="450"/><line x1="155" y1="450" x2="195" y2="450"/>
+        <line x1="385" y1="505" x2="385" y2="438"/><line x1="367" y1="438" x2="403" y2="438"/>
+        <line x1="225" y1="425" x2="225" y2="385"/><line x1="340" y1="415" x2="340" y2="378"/>
+      </g>
+      <!-- 다른 대상자의 흔적: 그을림·긁힘·회차 숫자 -->
+      <g fill="#E8C24A" fill-opacity="0.3"><ellipse cx="205" cy="540" rx="30" ry="7"/><ellipse cx="360" cy="520" rx="22" ry="5"/><ellipse cx="248" cy="430" rx="14" ry="3"/></g>
+      <g stroke="#E8C24A" stroke-width="2" stroke-opacity="0.8"><line x1="140" y1="560" x2="160" y2="548"/><line x1="146" y1="566" x2="168" y2="552"/><line x1="404" y1="530" x2="420" y2="520"/></g>
+      <g font-size="14" fill="#E8C24A" font-weight="700"><text x="120" y="512">07</text><text x="420" y="496">12</text><text x="252" y="416">19</text></g>
+      <!-- 맞은편 R01 -->
+      <rect x="262" y="296" width="36" height="46" fill="#3FB8A8"/>
+      <text x="280" y="290" font-size="14" font-weight="700" fill="#3FB8A8" text-anchor="middle">R01</text>
+      <!-- 좁은 H01 현관 (앞쪽 벽) -->
+      <g stroke="#C8963E" stroke-width="3">
+        <polygon points="0,0 110,110 110,600 0,640" fill="#C8963E" fill-opacity="0.16"/>
+        <polygon points="560,0 450,110 450,600 560,640" fill="#C8963E" fill-opacity="0.16"/>
+        <polygon points="0,0 560,0 450,110 110,110" fill="#142124"/>
+        <polygon points="0,640 560,640 450,600 110,600" fill="#C8963E" fill-opacity="0.25"/>
+      </g>
+      <text x="280" y="62" font-size="26" font-weight="700" fill="#E8C24A" text-anchor="middle">X01 대형 반응실험홀</text>
+      <text x="280" y="630" font-size="20" font-weight="700" fill="#C8963E" text-anchor="middle" stroke="#142124" stroke-width="6" paint-order="stroke">H01 수용현관 (좁음)</text>
+      <text x="440" y="584" font-size="16" fill="#E8C24A" text-anchor="end" stroke="#142124" stroke-width="5" paint-order="stroke">다른 대상자의 시험 흔적</text>
+    </g>
+    <rect width="560" height="640" fill="none" stroke="#F6EDDC" stroke-width="3"/>
+  </g>
+
+  <!-- ===== 컷 3 : R01 → R02 / C01 ===== -->
+  <g transform="translate(1200,140)">
+    <g clip-path="url(#panel)">
+      <rect width="560" height="640" fill="#142124"/>
+      <!-- 직원전실 (소실점 280,300) -->
+      <g stroke="#3FB8A8" stroke-width="2.5">
+        <polygon points="0,60 190,220 190,380 0,640" fill="#3FB8A8" fill-opacity="0.14"/>
+        <polygon points="560,60 370,220 370,380 560,640" fill="#3FB8A8" fill-opacity="0.08"/>
+        <polygon points="0,640 190,380 370,380 560,640" fill="#3FB8A8" fill-opacity="0.05"/>
+      </g>
+      <!-- 사물함 -->
+      <g stroke="#3FB8A8" stroke-opacity="0.8" stroke-width="2">
+        <line x1="40" y1="94" x2="40" y2="585"/><line x1="80" y1="127" x2="80" y2="531"/>
+        <line x1="115" y1="157" x2="115" y2="483"/><line x1="145" y1="182" x2="145" y2="442"/>
+        <line x1="170" y1="203" x2="170" y2="407"/>
+      </g>
+      <g fill="#3FB8A8"><rect x="58" y="300" width="6" height="18"/><rect x="96" y="300" width="5" height="15"/><rect x="128" y="300" width="4" height="12"/></g>
+      <!-- 걸린 근무복 -->
+      <line x1="460" y1="170" x2="490" y2="170" stroke="#3FB8A8" stroke-width="3"/>
+      <path d="M465 172 L485 172 L498 280 L452 280 Z" fill="#3FB8A8" fill-opacity="0.45" stroke="#3FB8A8" stroke-width="2"/>
+      <text x="476" y="306" font-size="14" fill="#3FB8A8" text-anchor="middle">근무복</text>
+      <!-- 끝벽의 두 문 -->
+      <rect x="190" y="220" width="180" height="160" fill="#142124" stroke="#F6EDDC" stroke-width="2"/>
+      <rect x="200" y="262" width="62" height="118" fill="#3FB8A8" fill-opacity="0.85"/>
+      <rect x="298" y="262" width="62" height="118" fill="#B8A6E8" fill-opacity="0.85"/>
+      <text x="231" y="252" font-size="18" font-weight="700" fill="#3FB8A8" text-anchor="middle">R02</text>
+      <text x="329" y="252" font-size="18" font-weight="700" fill="#B8A6E8" text-anchor="middle">C01</text>
+      <!-- 분기 화살표 -->
+      <path d="M270 610 Q 250 500 234 392" fill="none" stroke="#3FB8A8" stroke-width="6" stroke-dasharray="14 9" marker-end="url(#arT)"/>
+      <path d="M290 610 Q 310 500 326 392" fill="none" stroke="#B8A6E8" stroke-width="6" stroke-dasharray="14 9" marker-end="url(#arV)"/>
+      <text x="24" y="40" font-size="24" font-weight="700" fill="#3FB8A8">R01 직원전실 · 처음 건넌다</text>
+      <text x="200" y="450" font-size="18" font-weight="700" fill="#3FB8A8" text-anchor="end" stroke="#142124" stroke-width="6" paint-order="stroke">분석실</text>
+      <text x="360" y="450" font-size="18" font-weight="700" fill="#B8A6E8" stroke="#142124" stroke-width="6" paint-order="stroke">보안동</text>
+      <!-- 뒤쪽 표기 -->
+      <rect x="16" y="560" width="210" height="64" fill="#142124" stroke="#C8963E" stroke-width="2" stroke-dasharray="6 5"/>
+      <text x="28" y="586" font-size="15" fill="#C8963E">뒤: X01 홀</text>
+      <text x="28" y="610" font-size="15" fill="#C8963E">평소 복귀 문 H01은 반대편</text>
+    </g>
+    <rect width="560" height="640" fill="none" stroke="#F6EDDC" stroke-width="3"/>
+  </g>
+
+  <!-- ===== 캡션 ===== -->
+  <g font-weight="700" font-size="30">
+    <text x="40" y="828" fill="#C8963E">컷 1 · 같은 식판</text>
+    <text x="620" y="828" fill="#E8C24A">컷 2 · 여러 시험자리</text>
+    <text x="1200" y="828" fill="#3FB8A8">컷 3 · 직원 세계로</text>
+  </g>
+  <g font-size="22" fill="#F6EDDC">
+    <text x="40" y="866">H02에선 모두 같은 식판으로 먹었다.</text>
+    <text x="40" y="898">지금은 S-03만 H06 포드로 받는다.</text>
+    <text x="620" y="866">좁은 H01을 지나 넓은 X01로.</text>
+    <text x="620" y="898">나만이 아니었다. 시험 흔적이 여럿.</text>
+    <text x="1200" y="866">늘 돌아가던 H01 반대편, R01을 건넌다.</text>
+    <text x="1200" y="898">첫 갈림: R02 분석실 / C01 보안동.</text>
+  </g>
+  <g font-size="17" fill="#F6EDDC" fill-opacity="0.7">
+    <text x="40" y="934">1인칭 · 회상(점선 테두리) + 지금 삽입</text>
+    <text x="620" y="934">1인칭 · 좁은 문틀 너머 1점 투시</text>
+    <text x="1200" y="934">1인칭 · 직원전실 1점 투시 · 두 문 분기</text>
+  </g>
+
+  <!-- 규칙과 범례 -->
+  <g font-size="15" fill="#F6EDDC" fill-opacity="0.75">
+    <text x="40" y="972">X01 출입은 H01·R01 두 곳뿐 · 환기구 지름길 없음 · 층·열쇠 퀘스트 없음</text>
+    <rect x="40" y="988" width="22" height="22" fill="#C8963E"/><text x="70" y="1005">수용 (황토)</text>
+    <rect x="190" y="988" width="22" height="22" fill="#E8C24A"/><text x="220" y="1005">실험 (금)</text>
+    <rect x="330" y="988" width="22" height="22" fill="#3FB8A8"/><text x="360" y="1005">직원 (청록)</text>
+    <rect x="480" y="988" width="22" height="22" fill="#B8A6E8"/><text x="510" y="1005">보안 (연보라)</text>
+    <text x="1760" y="1005" text-anchor="end">V0.03 제안</text>
+  </g>
+</svg>

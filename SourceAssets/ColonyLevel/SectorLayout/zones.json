@@ -1,0 +1,301 @@
+{
+  "zones": [
+    {
+      "room": "F",
+      "name": "Foreman dispatch office",
+      "near": "F02 Stalled conveyor",
+      "shape": "return",
+      "finish": "glass",
+      "span": 3.6,
+      "returnLength": 2.4,
+      "height": 2.4,
+      "reason": "Half-glazed steel-framed office on the far side of the stalled belt from both doors, so the foreman could watch the belt and the press line. Open end faces the belt; it does not touch the C02 inner door approach or the OUT exit and creates no step or drop."
+    },
+    {
+      "room": "F",
+      "name": "Tool crib screen",
+      "near": "Tool trolley below broken window",
+      "shape": "screen",
+      "finish": "steel",
+      "span": 2.85,
+      "returnLength": 1.75,
+      "height": 2.0,
+      "reason": "Mesh steel screen behind the tool trolley under the broken window marks a small issue crib along the side wall; it stands parallel to the wall, leaving the hall floor and both door approaches open."
+    },
+    {
+      "room": "H01",
+      "name": "Intake measurement recess",
+      "near": "Check-in bench",
+      "shape": "return",
+      "finish": "paint",
+      "span": 3.25,
+      "returnLength": 1.3,
+      "height": 1.92,
+      "reason": "Turn the admission interview away from the through route to X01; leave the bench side open so residents can step directly into the measurement recess."
+    },
+    {
+      "room": "H02",
+      "name": "Portion issue and return hatch",
+      "near": "Serving queue lane 1",
+      "shape": "service",
+      "finish": "tile",
+      "span": 6.4,
+      "returnLength": 1.85,
+      "height": 2.12,
+      "reason": "Hand out measured portions through the counter-height opening; direct used trays to the return end of the serving counter, keeping the existing dining queue and tables clear."
+    },
+    {
+      "room": "H07",
+      "name": "Dry change vestibule",
+      "near": "Dry towel shelf",
+      "shape": "screen",
+      "finish": "tile",
+      "span": 3.05,
+      "returnLength": 1.42,
+      "height": 1.95,
+      "reason": "Shield the clean towel and dressing side from the wet basin row. A side entrance lets residents change clear of the H03 to H10 path."
+    },
+    {
+      "room": "H10",
+      "name": "Clean linen handoff pocket",
+      "near": "Clean linen cart",
+      "shape": "return",
+      "finish": "steel",
+      "span": 3.55,
+      "returnLength": 1.58,
+      "height": 2.04,
+      "reason": "Provide a clean cart waiting pocket at the folded-linen pickup, with the open face clear for pushing a cart out towards the west dormitory."
+    },
+    {
+      "room": "X01",
+      "name": "Escorted hold at observation window",
+      "near": "Group waiting bench",
+      "shape": "return",
+      "finish": "glass",
+      "span": 10.4,
+      "returnLength": 2,
+      "height": 2.4,
+      "reason": "A short holding line at the H01-side group waiting bench faces the staff observation deck. Its one open side admits and releases the escorted subject along the same route, clear of the trial floor and the two original door connections."
+    },
+    {
+      "room": "P01",
+      "name": "Intake tally office",
+      "near": "Receiving clerk window 1",
+      "shape": "return",
+      "finish": "glass",
+      "span": 3.3,
+      "returnLength": 1.98,
+      "height": 2.16,
+      "reason": "Close the back of the existing glazed clerk counter so the receiver can see the roller bed while the clerk has an opening into the room-side working aisle. Leave the dock-to-P02 cart lane outside the office."
+    },
+    {
+      "room": "P02",
+      "name": "Picked order recess",
+      "near": "Order picking bench 1",
+      "shape": "return",
+      "finish": "steel",
+      "span": 3.25,
+      "returnLength": 1.89,
+      "height": 1.68,
+      "reason": "Use the end of the first picking rack as a side wall for checked orders. Its open face feeds the hand truck toward P01; the main through aisle remains continuous to P04 and the food store."
+    },
+    {
+      "room": "P04",
+      "name": "Removed parts alcove",
+      "near": "Motor teardown bench 1",
+      "shape": "service",
+      "finish": "steel",
+      "span": 3.35,
+      "returnLength": 1.52,
+      "height": 1.93,
+      "reason": "Extend the existing teardown screen to make a bench alcove for loose components. Open it toward the repair cart and keep the lift platform and the routes to pump and blower service clear."
+    },
+    {
+      "room": "P07",
+      "name": "Sample rinse recess",
+      "near": "Water sample station 1",
+      "shape": "return",
+      "finish": "tile",
+      "span": 3,
+      "returnLength": 2.12,
+      "height": 1.8,
+      "reason": "Return the splash wall around the basin at the reservoir sample station. The approach and bottle handoff stay on the trolley side, and the pump footbridge remains in the main room."
+    },
+    {
+      "room": "P08",
+      "name": "Filter change alcove",
+      "near": "Filter change staging 1",
+      "shape": "service",
+      "finish": "steel",
+      "span": 3.54,
+      "returnLength": 1.5,
+      "height": 2.07,
+      "reason": "Join the louvered screen at the filter staging point so removed stock has a service recess beside the spares rack. Open its long side to the service cart and leave the path to the waste handoff clear."
+    },
+    {
+      "room": "P09",
+      "name": "Dry return vestibule",
+      "near": "Dry return handoff 1",
+      "shape": "gateway",
+      "finish": "tile",
+      "span": 3.3,
+      "returnLength": 1.46,
+      "height": 2.06,
+      "reason": "Turn the end of the existing dry-side wall around the empty trolley to create a recognizable handoff opening facing the drying rack. The wet booth remains across the wall and the P07-P10 through route continues past it."
+    },
+    {
+      "room": "R05",
+      "name": "Transparency viewing recess",
+      "near": "Image annotation desk",
+      "shape": "return",
+      "finish": "paint",
+      "span": 2.85,
+      "returnLength": 1.05,
+      "height": 2.03,
+      "reason": "An opaque back and short side shade the slide viewer and annotation surface from the lit circulation side. Leave the desk chair end open toward the local work aisle; keep the existing image scanner cubicles separate."
+    },
+    {
+      "room": "R06",
+      "name": "Returns and quiet reading threshold",
+      "near": "Returns shelf",
+      "shape": "return",
+      "finish": "paint",
+      "span": 2.9,
+      "returnLength": 1.05,
+      "height": 1.48,
+      "reason": "Readers leave returned volumes on the aisle-facing shelf before taking a seat. A shoulder-height return separates this standing queue from the quiet reading tables and the four individual carrels. Leave the open end facing the returns aisle."
+    },
+    {
+      "room": "R08",
+      "name": "Originals issue and comparison threshold",
+      "near": "Comparison desk",
+      "shape": "gateway",
+      "finish": "steel",
+      "span": 3.2,
+      "returnLength": 1.12,
+      "height": 2.1,
+      "reason": "Mark the staff-side crossing from the locked originals stack to the comparison desk without enclosing the reader. Keep the comparison surface and ledger cradle on the reading side; align the open crossing with the local stack aisle."
+    },
+    {
+      "room": "R03",
+      "name": "Empty carrier return pocket",
+      "near": "Sealed cart",
+      "shape": "service",
+      "finish": "steel",
+      "span": 2.6,
+      "returnLength": 1.05,
+      "height": 1.48,
+      "reason": "Park empty carriers beside the take-back side of the existing handoff counter. A short screened side separates waiting carts from the signing position and leaves a clear opening toward the cart aisle."
+    },
+    {
+      "room": "C01",
+      "name": "Watch office vestibule",
+      "near": "Control window",
+      "shape": "return",
+      "finish": "glass",
+      "span": 6.35,
+      "returnLength": 2.6,
+      "height": 2.28,
+      "reason": "Use the existing three-pane control window as the face toward the waiting bench and the open hall. Form the office on the console side with a glazed wall and one short return. Leave a side opening behind the window duty console and a standing position on the public side. Keep the dais, the six approach aisles and the line of sight from the central floor to the window clear."
+    },
+    {
+      "room": "C02",
+      "name": "Intake log handover counter",
+      "near": "Entry log desk",
+      "shape": "service",
+      "finish": "paint",
+      "span": 3.25,
+      "returnLength": 1.28,
+      "height": 1.85,
+      "reason": "Make the existing log desk and credential station the handover point. Use the service opening to pass a card across the counter. Keep the desk corner available for the shift punch, and keep the inspection counter with the bag separate. Leave the public side open to the floor and the staff end open toward the badge cabinet. Do not project into the ascent or the screening gate."
+    },
+    {
+      "room": "C04",
+      "name": "Radio desk acoustic return",
+      "near": "Communications console",
+      "shape": "return",
+      "finish": "paint",
+      "span": 3.15,
+      "returnLength": 2.65,
+      "height": 1.9,
+      "reason": "Place a short sound screen behind the occupied radio position, with the open end facing the service aisle toward the radio rack. The seated operator keeps access to the console front, headset and charging cradle. The rack face, fan and existing radio booths keep their own working space."
+    },
+    {
+      "room": "C05",
+      "name": "Returned equipment sorting pocket",
+      "near": "Returns case",
+      "shape": "service",
+      "finish": "steel",
+      "span": 2.7,
+      "returnLength": 1.16,
+      "height": 1.46,
+      "reason": "Make a low staff-side sorting pocket beside the returns case. Its opening faces the inside equipment aisle so returned gear can reach the equipment shelf without being put back on the clean checkout counter. Leave the existing issue cages and the room routes clear."
+    },
+    {
+      "room": "W02",
+      "name": "Cold store nook",
+      "near": "Prep counter",
+      "shape": "return",
+      "finish": "tile",
+      "span": 3.2,
+      "returnLength": 1.3,
+      "height": 2.15,
+      "reason": "Separates chilled stock from the hot line; opening faces the prep counter so cooks turn straight to it without crossing the tray cart route."
+    },
+    {
+      "room": "W03",
+      "name": "Dish wash vestibule",
+      "near": "Wash sink",
+      "shape": "screen",
+      "finish": "tile",
+      "span": 3.0,
+      "returnLength": 0.0,
+      "height": 1.8,
+      "reason": "Splash screen hides the wet sink side from the tray return queue; open end toward the conveyor so returned trays pass to washing."
+    },
+    {
+      "room": "W04",
+      "name": "Locker aisle",
+      "near": "Personal lockers",
+      "shape": "return",
+      "finish": "paint",
+      "span": 3.6,
+      "returnLength": 1.2,
+      "height": 2.0,
+      "reason": "Short return turns the lockers into a changing aisle off the bunk rows; opening faces the dormitory route to W06."
+    },
+    {
+      "room": "W06",
+      "name": "Wash vestibule",
+      "near": "Basin row",
+      "shape": "gateway",
+      "finish": "tile",
+      "span": 3.2,
+      "returnLength": 1.0,
+      "height": 2.15,
+      "reason": "Gateway frame divides the dry entry from the wet basin row and keeps the W04-W05 through route straight."
+    },
+    {
+      "room": "W07",
+      "name": "Triage screen",
+      "near": "Examination bed",
+      "shape": "screen",
+      "finish": "glass",
+      "span": 2.8,
+      "returnLength": 0.0,
+      "height": 1.9,
+      "reason": "Frosted screen gives the examination bed privacy from the corridor while the medicine shelf side stays open to staff."
+    },
+    {
+      "room": "W08",
+      "name": "Kitchenette service hatch",
+      "near": "Snack locker",
+      "shape": "service",
+      "finish": "steel",
+      "span": 2.6,
+      "returnLength": 0.9,
+      "height": 1.2,
+      "reason": "Low counter return around the snack locker forms a small brew point for the coffee urn, opening toward the sofa area."
+    }
+  ]
+}

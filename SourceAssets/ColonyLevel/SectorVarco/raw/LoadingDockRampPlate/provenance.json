@@ -1,0 +1,38 @@
+{
+  "asset": "LoadingDockRampPlate",
+  "region": "factory",
+  "source": "VARCO 3D",
+  "workspaceTier": "CREATOR",
+  "flowId": "e40ced43-5d79-4a5e-a1df-811f8d7c068e",
+  "executionId": "764b4052-a6b7-4278-97f7-4b98c2f2a42a",
+  "sharedBatchEstimatePoints": 500,
+  "imageModel": "nano-banana-pro",
+  "licenseSetting": "PRIVATE",
+  "sourceNodes": {
+    "TextInput": "d19e5f7f-1f91-4fa3-baf8-b163b0ec9183",
+    "GenerateImage": "6cdfa481-c817-4a16-9c5f-593d3a3cd098",
+    "Generate3D": "67c7853d-a5ca-4618-b3af-a916713bf99a"
+  },
+  "meshTaskId": "f9f916e1-650d-47ac-b4d0-42ab6d8f67c2",
+  "purpose": "Heavy steel dock plate that bridged the gap between the yard loading stand and truck beds; left propped down beside the stand after the last loading, showing the yard once moved goods by hand truck. Reads as plant equipment, not as a recent refuelling story.",
+  "placementRoomIds": [
+    "F"
+  ],
+  "support": "floor",
+  "targetLongestDimensionMetres": 1.22,
+  "referenceFile": "reference.png",
+  "referenceSha256": "d5e4ac288d1d1365434ee833cfe78b49b03f3783992c619b4eee6912d96cb052",
+  "originalFile": "result.glb",
+  "originalBytes": 6667820,
+  "originalSha256": "fda1f29cde16e4354dcbc7ed003255c183f160379398cd853fd5da3b8ba124c5",
+  "triangles": 16000,
+  "embeddedImages": 2,
+  "materialTextureInputs": [
+    {
+      "albedo": 0,
+      "normal": 1,
+      "metallicRoughness": null,
+      "occlusion": null
+    }
+  ]
+}

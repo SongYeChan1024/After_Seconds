@@ -3,11 +3,10 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 #region 의사코드
-// Loading만 열린 상태에서 시작하면 공통 GameRoot를 추가로 연다.
+// The title opens this screen before the first colony sector.
 // 요청에 따라 화면을 켜거나 숨긴다. 화면이 보이는 동안 실제 경과 시간으로 활동 막대를 왕복시킨다.
 #endregion
 
-// 첫 진입에서는 GameRoot를 불러온다. 이후 같은 화면을 층 이동과 재시도에 다시 쓴다.
 public sealed class LoadingScreen : MonoBehaviour
 {
     public const string ScenePath = "Assets/Afrer_Seconds/01.Scenes/Loading.unity";
@@ -42,10 +41,29 @@ public sealed class LoadingScreen : MonoBehaviour
         blackout.alpha = to;
     }
 
-    private void Start()
+    private IEnumerator Start()
     {
-        if (SceneManager.sceneCount == 1 && SceneManager.GetActiveScene() == gameObject.scene)
-            SceneManager.LoadSceneAsync(SceneFlow.RootPath, LoadSceneMode.Additive);
+        if (SceneManager.sceneCount != 1 || SceneManager.GetActiveScene() != gameObject.scene)
+            yield break;
+
+        SetVisible(true);
+        yield return null;
+        var load = ColonyLevelEntry.LoadSector(ColonyLevelEntry.Scenes[0]);
+        if (load == null) yield break;
+        load.allowSceneActivation = false;
+        try
+        {
+            while (load.progress < .9f) yield return null;
+            if (blackout)
+            {
+                blackout.gameObject.SetActive(true);
+                yield return Fade(0f, 1f, fadeToBlack);
+            }
+        }
+        finally
+        {
+            load.allowSceneActivation = true;
+        }
     }
 
     public void SetVisible(bool visible)

@@ -1,0 +1,25 @@
+{
+  "sector": "research",
+  "items": [
+    {
+      "id": "LedgerCradle",
+      "purpose": "Support a fragile bound original while a staff member reads or compares archive records.",
+      "rooms": ["R06", "R08"],
+      "support": "bench",
+      "length": 0.48,
+      "near": "desk",
+      "nearByRoom": {"R06": "LivingDesk", "R08": "BX_ProtocolTable"},
+      "prompt": "Photoreal single archival desk prop: a small freestanding book-conservation cradle with a thick open clothbound ledger seated firmly in its shallow V. Worn dark walnut triangular end cheeks, faded deep green felt pads, a wide ivory page block with gently curved blank pages and slightly darkened edges, narrow dull brass lip pins. One compact connected assembly, broad stable flat base, open pages face up, believable dimensions 48 cm wide. Strong three-quarter front view with both wooden cheeks and green felt visible, soft diffuse studio lighting, isolated on plain neutral grey background. No scene, floor plane, people, hands, text, labels, logos, floating parts or additional objects."
+    },
+    {
+      "id": "SlideViewer",
+      "purpose": "Read archived photographic transparencies at the imaging desk or during a case-file review meeting.",
+      "rooms": ["R05", "R09"],
+      "support": "bench",
+      "length": 0.32,
+      "near": "Activity islands",
+      "nearByRoom": {"R05": "LC_SignalAnalysisBench", "R09": "BL_ConferenceTable"},
+      "prompt": "Photoreal single vintage tabletop transparency slide viewer for an underground records office. Compact dusty desaturated blue-grey enameled sheet-metal wedge on four small dark feet, full-width inclined dark charcoal rubber viewing hood, inset pale frosted glass aperture inside the hood, one captive cream slide carrier protruding from its narrow side slot, knurled focusing wheel on the side. Rounded rolled metal edges, soft scuffs and worn corners, broad flat base, 32 cm wide. Front three-quarter studio product photograph showing the aperture and side wheel together; soft diffuse light, isolated against plain neutral grey. All elements attached in a single coherent assembly. No scene, people, hands, text, logo, digital display, cables or separate accessories."
+    }
+  ]
+}

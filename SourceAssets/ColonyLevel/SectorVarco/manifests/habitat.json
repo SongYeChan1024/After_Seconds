@@ -1,0 +1,37 @@
+{
+  "sector": "habitat",
+  "items": [
+    {
+      "id": "IntakeDialScale",
+      "purpose": "Record intake weight at admission and check recovery before returning a resident to the dormitory.",
+      "rooms": [
+        "H01",
+        "H08"
+      ],
+      "support": "floor",
+      "length": 0.43,
+      "near": "H01: Check-in bench; H08: Recovery bed",
+      "prompt": "Single portable vintage mechanical clinic floor scale, broad 43 cm low cast-steel platform with a dark olive ribbed rubber foot pad, pale enamel rounded front and one large recessed analog dial with a visible orange pointer. Stable flat bottom, worn enamel at corners, fine grime caught in the rubber, soft institutional mint and graphite finish. Clearly a human weighing scale with enough room for two feet, no tall column. Complete isolated product, three-quarter view slightly above, sharp readable silhouette, neutral studio ground, no room, people, words, numerals or brand marks.",
+      "nearByRoom": {
+        "H01": "Check-in bench",
+        "H08": "Recovery bed"
+      }
+    },
+    {
+      "id": "PortionLadleStand",
+      "purpose": "Issue repeatable portions at the staffed dining counter and organise the three serving measures at the meal preparation station.",
+      "rooms": [
+        "H02",
+        "H09"
+      ],
+      "support": "bench",
+      "length": 0.39,
+      "near": "Serving counter",
+      "nearByRoom": {
+        "H02": "Serving counter",
+        "H09": "Tray sorting counter"
+      },
+      "prompt": "One portable institutional portion-control ladle stand, exactly three rigid stainless serving ladles of visibly different bowl sizes clipped to one sturdy rail above one low rectangular enamel drip tray. The handle ends are short, thick and braced against the rail, the three bowls hang in a staggered row and remain fully visible. Folded steel side brackets meet the wide flat tray base; all pieces form one cohesive stationary assembly. Thirty-nine centimetres wide. Worn cream enamel rim, restrained scratches on dull silver bowls, tiny mustard colour bands without letters. Isolated studio product view from front three-quarter slightly above, entire silhouette in frame, neutral backdrop. No urn, cups, people, scenery, extra items, labels, text or numerals."
+    }
+  ]
+}

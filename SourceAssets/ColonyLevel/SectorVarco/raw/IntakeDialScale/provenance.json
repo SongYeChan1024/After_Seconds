@@ -1,0 +1,39 @@
+{
+  "asset": "IntakeDialScale",
+  "region": "habitat",
+  "source": "VARCO 3D",
+  "workspaceTier": "CREATOR",
+  "flowId": "e40ced43-5d79-4a5e-a1df-811f8d7c068e",
+  "executionId": "26d423ed-a056-4b24-9e20-a47ac16a242b",
+  "sharedBatchEstimatePoints": 1000,
+  "imageModel": "nano-banana-pro",
+  "licenseSetting": "PRIVATE",
+  "sourceNodes": {
+    "TextInput": "affda3a2-0ad9-4980-acb1-986c6fc9faa8",
+    "GenerateImage": "49a1913e-37cf-45dd-abd3-46dfb4561294",
+    "Generate3D": "14fb5272-1666-4d63-b552-516c99e3c718"
+  },
+  "meshTaskId": "07c2918e-b52e-46fd-bf27-5d672733bd7d",
+  "purpose": "Record intake weight at admission and check recovery before returning a resident to the dormitory.",
+  "placementRoomIds": [
+    "H01",
+    "H08"
+  ],
+  "support": "floor",
+  "targetLongestDimensionMetres": 0.43,
+  "referenceFile": "reference.png",
+  "referenceSha256": "ca1458e2be887bf739b1b05e9dc54a76315a688bc35f464a1588c7bdadbed5d3",
+  "originalFile": "result.glb",
+  "originalBytes": 6890704,
+  "originalSha256": "b85582d2e0a1ed647d409c2a8108a53208029eba1440990187b44277d7844c3d",
+  "triangles": 16000,
+  "embeddedImages": 2,
+  "materialTextureInputs": [
+    {
+      "albedo": 0,
+      "normal": 1,
+      "metallicRoughness": null,
+      "occlusion": null
+    }
+  ]
+}
