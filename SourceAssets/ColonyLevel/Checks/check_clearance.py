@@ -39,7 +39,7 @@ def scan_scene(path):
             transforms[reference(body, "m_GameObject")] = uid
         if kind == 114:
             name = field(body, "m_EditorClassIdentifier").split("::")[-1]
-            if name in ("ColonyWatchBinding", "ColonySecurityDoor", "ColonyKeycard", "ColonyPortal", "ColonySurfaceExit") and field(body, "m_Enabled") == "1":
+            if name in ("ColonyWatchBinding", "HabitatPatrolBinding", "ColonySecurityDoor", "ColonyKeycard", "H06OpeningDirector", "ColonyPortal", "ColonySurfaceExit") and field(body, "m_Enabled") == "1":
                 scripts.append((name, body))
 
     def hierarchy(go):
@@ -65,7 +65,7 @@ def scan_scene(path):
             go = reference(records[parent], "m_GameObject") if parent else 0
         return ancestry
 
-    result = {"doors": {}, "guards": [], "starters": [], "portals": [], "exits": []}
+    result = {"doors": {}, "guards": [], "starters": [], "openings": [], "portals": [], "exits": []}
     for name, body in scripts:
         chain = hierarchy(reference(body, "m_GameObject"))
         if not chain:
@@ -77,12 +77,21 @@ def scan_scene(path):
             if station in result["doors"] or station.split("-")[0] != room:
                 raise ValueError(f"{path.name}: duplicate/wrong room for door {station} under {chain}")
             result["doors"][station] = int(field(body, "clearance", "0"))
-        elif name == "ColonyWatchBinding":
+        elif name in ("ColonyWatchBinding", "HabitatPatrolBinding"):
             if not passage:
                 raise ValueError(f"{path.name}: actual guard binding outside any passage: {chain}")
             result["guards"].append(passage)
         elif name == "ColonyKeycard" and field(body, "starter") == "1":
             result["starters"].append((room, int(field(body, "level"))))
+        elif name == "H06OpeningDirector":
+            opening = records.get(reference(body, "opening"), "")
+            required = ("insideFeet", "hatch", "corridorPost", "mealGuard", "tray")
+            if (field(opening, "m_EditorClassIdentifier").split("::")[-1] != "B5MealOpening"
+                    or field(opening, "m_Enabled") != "1"
+                    or reference(opening, "m_GameObject") != reference(body, "m_GameObject")
+                    or any(reference(opening, key) not in records for key in required)):
+                raise ValueError(f"{path.name}: incomplete first-swap opening under {chain}")
+            result["openings"].append(room)
         elif name == "ColonyPortal":
             result["portals"].append((passage, field(body, "destination")))
         elif name == "ColonySurfaceExit":
@@ -123,8 +132,9 @@ def validate(plan, saved):
     errors = []
     if set(doors) != expected:
         errors.append(f"Unexpected saved doors {sorted(set(doors) - expected)}")
-    if starts != [("H06", 1)]:
-        errors.append(f"Expected one active H06 L1 starter; found {starts}")
+    openings = [(scene, room) for scene, data in saved.items() for room in data["openings"]]
+    if openings != [("SubjectHabitat", "H06")] or starts:
+        errors.append(f"Expected the H06 guard exchange as the only starter: openings={openings}, loose cards={starts}")
     if saved["FactoryExterior"]["exits"] != ["F"]:
         errors.append("FactoryExterior requires one active physical surface exit under F")
     for s in SCENES:
@@ -150,7 +160,7 @@ def validate(plan, saved):
                     todo.append(neighbor)
         reached.append(seen)
     if reached[0] != {"H06"}:
-        errors.append("L0 escapes H06 before the starter")
+        errors.append("L0 escapes H06 before taking the opening guard's card")
     for carrier, reward in CARRIERS.items():
         scene, passage = carrier
         if carrier not in guards:
@@ -183,7 +193,7 @@ def main():
         print("FAIL:", error)
     if errors:
         return 1
-    print("PASS: previous-tier access to both guard passages and L3 access to C02-F.")
+    print("PASS: H06 first-swap setup, previous-tier access to both guard passages and L3 access to C02-F.")
     return 0
 
 

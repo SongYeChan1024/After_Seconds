@@ -265,9 +265,9 @@ public static class ColonyLiving
     {
         switch (i)
         {
-            case 0: M(a, MedicalBed, 0, 0, 0, V(1.0f, 0, 2.2f), label);
+            case 0: M(a, HabitatAssetKit.Kit + "MedicalBed_Soft.fbx", 0, 0, 0, V(1.0f, 0, 2.2f), label);
                     M(a, VitalMonitor, 0.85f, -0.7f, -20, V(0.5f, 1.5f, 0), label + "_Monitor"); return;
-            case 1: var b = M(a, MedicalBed, 0, 0, 0, V(1.0f, 0, 2.2f), label);
+            case 1: var b = M(a, HabitatAssetKit.Kit + "MedicalBed_Soft.fbx", 0, 0, 0, V(1.0f, 0, 2.2f), label);
                     On(a, b, BedLinen, 0, 0.3f, V(0.8f, 0, 0.6f), label + "_FoldedSheet"); return;
             case 2: M(a, PrivacyCurtain, 0, 0, 0, V(2.0f, 1.9f, 0), label); return;
             case 3: var d = M(a, SmallDesk, 0, 0, 0, V(0.8f, 0, 0.5f), label);

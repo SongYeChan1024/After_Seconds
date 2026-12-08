@@ -30,6 +30,18 @@ public class PlayerInventory : MonoBehaviour
     public WorldItem Candidate => Focused as WorldItem;
     public string Message => Time.time < messageUntil ? message : null;
     public event System.Action Changed;
+    // 선택한 소지품을 읽어 달라는 요청(V). 점검표 등 문서 화면(ManagerAD의 FacilityDocument)이 구독해 열 수 있으면 true를 돌려준다.
+    public static event System.Func<WorldItem, bool> ReadRequested;
+
+    // 구독한 쪽 중 하나라도 이 물건을 열었으면 true. 아무도 열지 않으면 아무 일도 없다.
+    public bool TryReadSelected()
+    {
+        var item = Selected;
+        if (!isActiveAndEnabled || item == null || ReadRequested == null) return false;
+        foreach (System.Func<WorldItem, bool> reader in ReadRequested.GetInvocationList())
+            if (reader(item)) return true;
+        return false;
+    }
 
     private void Awake()
     {

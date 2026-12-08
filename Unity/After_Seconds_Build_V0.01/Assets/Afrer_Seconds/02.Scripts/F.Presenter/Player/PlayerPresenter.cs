@@ -528,6 +528,9 @@ ThrowMode 입력 이벤트를 받으면 — OnThrowMode:
             enabled = false; // 이후 Update 호출을 막는다.
             return; // Awake() 종료
         }
+
+        // 커서 잠금은 컷씬으로 이 컴포넌트가 꺼져도 유지돼야 하므로 별도 컴포넌트가 맡는다. 프리팹 수정 없이 붙인다.
+        if (!GetComponent<PlayerCursorLock>()) gameObject.AddComponent<PlayerCursorLock>();
     }
 
     // Player Input의 Move 입력을 처리하기 위해 만든 전용 함수.
@@ -695,11 +698,28 @@ ThrowMode 입력 이벤트를 받으면 — OnThrowMode:
 
     private void Update()
     {
+        // 커서가 보이는 동안(Esc 또는 단말 UI): 한 번짜리 입력을 버리고, 이동·시점은 멈춘다.
+        // 몸의 중력·착지는 계속되도록 Move는 0 입력으로 그대로 부른다.
+        bool cursorFree = PlayerCursor.Free;
+        if (cursorFree)
+        {
+            crouchTogglePressed = jumpPressed = throwStancePressed = throwModePressed = false;
+            attackPressed = attackReleased = aimPressed = aimReleased = false;
+            interactPressed = dropPressed = false; selectionStep = 0;
+            if (playerThrow.IsAiming) playerThrow.CancelAim();
+        }
+        // V: 선택한 소지품(점검표 등) 읽기. 입력 액션 자산을 바꾸지 않고 키보드에서 직접 읽는다.
+        else if (inventory != null && Keyboard.current != null && Keyboard.current.vKey.wasPressedThisFrame && inventory.TryReadSelected())
+            playerThrow.ExitStance();
+        Vector2 moveInput = cursorFree ? Vector2.zero : this.moveInput;
+        bool sprintInput = !cursorFree && this.sprintInput;
+
         // 좌우 입력으로 플레이어 전체를, 상하 입력으로 CameraRoot를 먼저 회전한다.
         // Motor는 이번 프레임에 회전한 플레이어의 방향을 기준으로 이동한다.
         // 확대 조준 중에는 같은 마우스 움직임에도 화면이 크게 움직이므로, 감도 비율을 곱해 낮춘다.
         // 확대하지 않았을 때는 비율이 1이라 입력이 그대로 전달된다.
-        playerLook.Rotate(lookInput * playerZoom.SensitivityScale);
+        // 다시 잠근 직후의 이동량은 커서가 가운데로 돌아간 값이라 버린다(시점 복귀 시 튐 방지).
+        if (!PlayerCursor.LookBlocked) playerLook.Rotate(lookInput * playerZoom.SensitivityScale);
 
         // 앉기 토글: C를 누른 순간 한 번만 처리한다.
         if (crouchTogglePressed)

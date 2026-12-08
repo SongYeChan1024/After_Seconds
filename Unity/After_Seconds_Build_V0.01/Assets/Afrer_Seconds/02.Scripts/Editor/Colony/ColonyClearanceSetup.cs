@@ -5,8 +5,8 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 // Editor helper for the clearance cards (owner: projects-cf).
-// EnsureStarter: idempotent H06 starter L1 card on the Isolation Pod shelf; ColonyBuilder.Build calls it
-// for H06, the menu runs it on the open SubjectHabitat. Play-mode QA entries: report, check, fresh-run reset.
+// Legacy shelf placement for a SubjectHabitat scene without its first-swap opening.
+// Play-mode QA entries: report, check, fresh-run reset.
 public static class ColonyClearanceSetup
 {
     public const string StarterName = "Clearance starter card L1";
@@ -45,6 +45,11 @@ public static class ColonyClearanceSetup
         if (Application.isPlaying || scene.name != "SubjectHabitat") { Debug.LogError("Open SubjectHabitat in edit mode first."); return; }
         var shell = scene.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<Transform>(true))
             .FirstOrDefault(t => t.parent && t.parent.name == "Rooms" && t.name.StartsWith("H06 "));
+        if (shell && shell.GetComponentInChildren<H06OpeningDirector>(true))
+        {
+            Debug.Log("H06 uses the first guard's service card.");
+            return;
+        }
         var room = ColonyBuilder.ReadPlan().rooms.FirstOrDefault(r => r.id == "H06");
         if (!shell || room == null) { Debug.LogError("H06 shell or plan room not found."); return; }
         Undo.RegisterFullObjectHierarchyUndo(shell.gameObject, "Place starter card");

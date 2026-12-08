@@ -34,6 +34,9 @@ public class WorldItem : MonoBehaviour, IInteractable
         linearDamping = body.linearDamping; angularDamping = body.angularDamping; maxAngularVelocity = body.maxAngularVelocity;
         Number = ++nextNumber;
         Ability = GetComponent<ItemAbility>();
+        // 놓여 있는 가벼운 물건은 처음부터 부딪히면 밀리고 넘어진다. (예전 빌더가 고정해 저장한 씬 물건 포함)
+        // 경비가 차는 물건·연출용 식판은 Awake 뒤 Wear/연출이 다시 고정한다.
+        if (body.isKinematic) { body.isKinematic = false; body.Sleep(); }
     }
 
     // 경비 허리의 소품은 보이지만 월드에서 집히지 않는다. 분리한 뒤에도 같은 객체와 잔탄을 쓴다.
@@ -58,7 +61,7 @@ public class WorldItem : MonoBehaviour, IInteractable
     {
         if (!CanPickup || newOwner == null) return false;
         owner = newOwner; thrown.Disarm();
-        body.linearVelocity = body.angularVelocity = Vector3.zero;
+        if (!body.isKinematic) body.linearVelocity = body.angularVelocity = Vector3.zero;
         body.isKinematic = true;
         gameObject.SetActive(false);
         transform.SetParent(owner, true);

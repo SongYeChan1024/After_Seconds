@@ -10,6 +10,27 @@ using UnityEngine.SceneManagement;
 
 public static class ColonyBuilder
 {
+    public static void ApplyHabitatRefit(Transform region)
+    {
+        if (!region || region.name != "Subject Habitat")
+            throw new ArgumentException("Expected the Subject Habitat region.", nameof(region));
+        SubjectHabitatRefitA.Apply(region);
+        SubjectHabitatRefitB.Apply(region);
+        SubjectHabitatRefitC.Apply(region);
+        HabitatAssetKit.ApplyWalls(region);
+        Physics.SyncTransforms();
+    }
+
+    public static void ApplyHabitatPopulation(Transform region)
+    {
+        if (!region || region.name != "Subject Habitat")
+            throw new ArgumentException("Expected the Subject Habitat region.", nameof(region));
+        SubjectHabitatGuards.Apply(region);
+        SubjectHabitatCameras.Apply(region);
+        SubjectHabitatResearchers.Apply(region);
+        SubjectHabitatFacilities.Apply(region);
+    }
+
     static readonly string[] Arrivals={"H06","R02","W01","C01","P01","F"};
     static readonly string[] RegionNames={"Subject Habitat","Research and Archives","Staff Quarters","Security Hub","Logistics and Plant","Factory Exterior"};
     public static ColonyPlan ReadPlan()
@@ -147,11 +168,11 @@ public static class ColonyBuilder
                 ColonySectorFit.Apply(region.transform,s,plan);
                 ColonySectorProps.Apply(region.transform,s,plan);
                 ColonySecondaryLods.Apply(region.transform);
-                var starterRoom=plan.rooms.FirstOrDefault(r=>r.sector==s && r.id=="H06");
-                if(starterRoom!=null)
+                if(s==0)
                 {
-                    var shell=region.transform.Find("Rooms/H06 "+starterRoom.name);
-                    Debug.Log("H06 starter card on "+ColonyClearanceSetup.EnsureStarter(shell,starterRoom));
+                    ApplyHabitatRefit(region.transform);
+                    ApplyHabitatPopulation(region.transform);
+                    SubjectHabitatOpening.Apply(region.transform);
                 }
                 ColonyReflections.Apply(pending);
                 if(!EditorSceneManager.SaveScene(pending,path))throw new IOException("Could not save "+path);

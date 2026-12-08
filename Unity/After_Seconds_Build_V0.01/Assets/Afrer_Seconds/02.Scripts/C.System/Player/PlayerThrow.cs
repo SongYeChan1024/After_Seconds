@@ -193,6 +193,29 @@ using UnityEngine;
 */
 
 #endregion
+#region 의사코드 Ver 0.7 (화면 가운데 조준 광선을 실제 발사와 궤적 표시가 함께 쓰기)
+
+/*
+(Ver 0.7: 표시선만 화면 가운데로 휘게 만들던 보정(CenterPreview)을 없앤다. 표시선은 실제 발사와 같은 물리 경로만 그린다.
+         대신 던지는 방향을 정할 때 쓰는 조준 광선을 "실제 화면을 그리는 카메라의 가운데"로 바꾼다. Ver 0.6에서 바뀐 부분만 적는다)
+
+조준 광선을 구하는 기능 — AimRay:
+    실제 화면을 그리는 카메라(Main Camera)가 있다면: 화면 가운데(0.5, 0.5)를 지나는 광선을 돌려준다
+    없다면: 눈 위치(throwOrigin)의 앞 방향 광선을 돌려준다
+
+던질 방향과 빠르기를 구하는 기능 — GetThrowVelocity 수정:
+    조준 광선을 구한다
+    조준 광선 위로 모이는 거리 안에 벽 등이 있다면: 그 지점까지의 거리를 쓴다 (최소 거리보다 짧아지지 않게)
+    조준점 = 조준 광선 위로 그 거리만큼 간 점
+    손에서 조준점을 향하는 방향에서 카메라 위아래 성분만 뺀다 (아래로 던지기가 솟구치지 않게, Ver 0.5와 같음)
+    앞쪽 성분이 너무 작으면 카메라 앞 방향으로 바꾼다 (가까운 벽에서 카메라 쪽으로 역발사하지 않게)
+    카메라 오른쪽 축을 기준으로 고른 각도만큼 들어 올리고, 빠르기를 곱해 돌려준다
+
+궤적 표시 — RefreshTrajectory 수정:
+    표시선을 휘게 만드는 보정을 하지 않는다. 실제 발사와 같은 TryGetLaunch 값으로 같은 물리 경로만 그린다
+*/
+
+#endregion
 // 의사코드 Ver 0.6:
 // 손의 현재 위치/물리 프로필 → 시작 겹침과 눈~손 구체 이동 검사 → 한 번만 즉시 발사.
 // 손 표시의 물건을 그 프레임에 숨기고 복귀한다. 이벤트 대기나 3초 대기는 없다.
@@ -406,18 +429,27 @@ public class PlayerThrow : MonoBehaviour
         return true;
     }
 
+    // 화면 가운데 조준점이 가리키는 광선. 실제 발사와 궤적 표시가 모두 이 광선 하나를 쓴다.
+    public Ray AimRay()
+    {
+        Camera view = Camera.main;
+        return view != null ? view.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f)) : new Ray(throwOrigin.position, throwOrigin.forward);
+    }
+
     private Vector3 GetThrowVelocity(Vector3 position)
     {
         float speed = isUnderhand ? settings.UnderhandSpeed : settings.OverhandSpeed;
         float angle = isUnderhand ? settings.UnderhandAngle : settings.OverhandAngle;
         float distance = isUnderhand ? settings.UnderhandConvergeDistance : settings.OverhandConvergeDistance;
-        if (Sweep(throwOrigin.position, throwOrigin.forward * distance, 0f, out RaycastHit hit))
+        Ray aim = AimRay();
+        if (Sweep(aim.origin, aim.direction * distance, 0f, out RaycastHit hit))
             distance = Mathf.Max(hit.distance, settings.MinConvergeDistance);
-        Vector3 local = throwOrigin.InverseTransformPoint(position);
-        // 수평만 중앙으로 수렴한다. 가까운 벽/아래 투척에서 카메라를 향해 역발사하지 않는다.
-        Vector3 direction = (throwOrigin.right * -local.x +
-            throwOrigin.forward * Mathf.Max(0.5f, distance - local.z)).normalized;
-        direction = Quaternion.AngleAxis(-angle, throwOrigin.right) * direction;
+        Quaternion view = Quaternion.LookRotation(aim.direction, throwOrigin.up);
+        Vector3 right = view * Vector3.right, ahead = aim.direction;
+        // 손 → 조준점에서 위아래 성분만 뺀다. 앞쪽이 0.5 m보다 짧으면(가까운 벽) 카메라 쪽으로 역발사하지 않게 늘린다.
+        Vector3 toAim = aim.GetPoint(distance) - position;
+        Vector3 direction = (right * Vector3.Dot(toAim, right) + ahead * Mathf.Max(0.5f, Vector3.Dot(toAim, ahead))).normalized;
+        direction = Quaternion.AngleAxis(-angle, right) * direction;
         if (isUnderhand)
         {
             // 시선을 올려도 로브가 되지 않는다. 좌우 조준은 유지한다.

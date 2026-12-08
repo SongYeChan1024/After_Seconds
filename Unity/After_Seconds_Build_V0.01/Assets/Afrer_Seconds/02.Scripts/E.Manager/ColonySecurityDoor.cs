@@ -100,6 +100,9 @@ public sealed class ColonySecurityDoor : MonoBehaviour
     {
         if (clearance <= 0) return true;
         if (IsPlayer(actor)) return ColonyClearance.CurrentLevel >= clearance;
+        // 연구원도 플레이어와 같은 등급 비교를 쓴다. 등급이 모자라면 경로가 막혀 ResearcherWork가 접근 실패로 자리를 푼다.
+        var researcher = actor.GetComponentInParent<ResearcherWork>();
+        if (researcher) return researcher.isActiveAndEnabled && researcher.Clearance >= clearance;
         var guard = actor.GetComponentInParent<GuardPresenter>();
         return guard && guard.isActiveAndEnabled && !guard.IsDown &&
                ColonyClearance.GuardTier(guard.gameObject.scene.name) >= clearance;

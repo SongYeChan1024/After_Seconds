@@ -1,0 +1,2023 @@
+{
+ "walls": [
+  {
+   "id": "H01-W1",
+   "room": "H01",
+   "t": 0.2,
+   "pts": [
+    -177.43677,
+    -109.6,
+    -174.2,
+    -109.6,
+    -174.2,
+    -101.0
+   ]
+  },
+  {
+   "id": "H01-S1",
+   "room": "H01",
+   "t": 0.2,
+   "pts": [
+    -159.0,
+    -114.63378999999999,
+    -159.0,
+    -111.0,
+    -170.6,
+    -111.0
+   ]
+  },
+  {
+   "id": "H01-E1",
+   "room": "H01",
+   "t": 0.2,
+   "pts": [
+    -155.76323,
+    -102.2,
+    -159.0,
+    -102.2,
+    -159.0,
+    -108.4
+   ]
+  },
+  {
+   "id": "H02-E1",
+   "room": "H02",
+   "t": 0.2,
+   "pts": [
+    -212.77980884281305,
+    -110.8,
+    -214.6,
+    -110.8,
+    -214.6,
+    -100.6
+   ]
+  },
+  {
+   "id": "H02-N1",
+   "room": "H02",
+   "t": 0.2,
+   "pts": [
+    -239.4,
+    -88.44797890630797,
+    -239.4,
+    -91.8,
+    -229.0,
+    -91.8
+   ]
+  },
+  {
+   "id": "H02-W1",
+   "room": "H02",
+   "t": 0.2,
+   "pts": [
+    -255.65005392698433,
+    -115.93431794662739,
+    -254.62030810423022,
+    -115.57744285574816,
+    -257.4364509127442,
+    -107.45159891914346
+   ]
+  },
+  {
+   "id": "H02-SW1",
+   "room": "H02",
+   "t": 0.2,
+   "pts": [
+    -251.03040128695957,
+    -118.6210901783164,
+    -248.00738777825256,
+    -114.80702681739135,
+    -243.46197972967406,
+    -118.40970161147389
+   ]
+  },
+  {
+   "id": "H02-S1",
+   "room": "H02",
+   "t": 0.2,
+   "pts": [
+    -234.9963996640839,
+    -121.53922731594298,
+    -235.49487412190527,
+    -118.43966303233277,
+    -229.37352801752718,
+    -117.45522315584702
+   ]
+  },
+  {
+   "id": "H05-N1",
+   "room": "H05",
+   "t": 0.2,
+   "pts": [
+    -225.4,
+    -160.14355,
+    -225.4,
+    -163.6,
+    -234.0,
+    -163.6
+   ]
+  },
+  {
+   "id": "H05-M1",
+   "room": "H05",
+   "t": 0.2,
+   "pts": [
+    -229.4,
+    -163.7,
+    -229.4,
+    -170.2
+   ]
+  },
+  {
+   "id": "H09-N1",
+   "room": "H09",
+   "t": 0.2,
+   "pts": [
+    -291.21053438762476,
+    -165.10488,
+    -284.5144347051038,
+    -170.37409849142463
+   ]
+  },
+  {
+   "id": "H09-C1",
+   "room": "H09",
+   "t": 0.2,
+   "pts": [
+    -299.0,
+    -174.2,
+    -292.4,
+    -174.2
+   ]
+  },
+  {
+   "id": "H02-M1",
+   "room": "H02",
+   "t": 0.2,
+   "pts": [
+    -246.0,
+    -106.2,
+    -238.5,
+    -106.2
+   ]
+  },
+  {
+   "id": "H02-M2",
+   "room": "H02",
+   "t": 0.2,
+   "pts": [
+    -234.5,
+    -104.6,
+    -226.5,
+    -104.6
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "room": "H01",
+   "suffix": "Bay 2/F1_KeyBoard",
+   "x": -157.55,
+   "z": -100.6
+  },
+  {
+   "room": "H01",
+   "suffix": "personal belongings 01/Anchor BX_EscortBench",
+   "x": -168.4,
+   "z": -107.6
+  },
+  {
+   "room": "H01",
+   "suffix": "personal belongings 02/Anchor BX_EscortBench",
+   "x": -163.2,
+   "z": -107.4
+  }
+ ],
+ "furniture": [
+  {
+   "id": "H01-F1",
+   "area": "H01",
+   "name": "기록 책상",
+   "use": "admin",
+   "x": -163.0,
+   "z": -100.1,
+   "sx": 1.6,
+   "sz": 0.8,
+   "yaw": 0.0,
+   "model": "B1/BL_ResearchDesk.fbx",
+   "h": 0.76,
+   "floorY": -19.7,
+   "items": [
+    {
+     "name": "모니터",
+     "count": 1,
+     "sx": 0.5,
+     "sy": 0.4,
+     "sz": 0.2,
+     "model": ""
+    },
+    {
+     "name": "서류철",
+     "count": 6,
+     "sx": 0.23,
+     "sy": 0.03,
+     "sz": 0.31,
+     "model": "B4/Pickup_Clipboard.fbx"
+    },
+    {
+     "name": "도장",
+     "count": 2,
+     "sx": 0.04,
+     "sy": 0.08,
+     "sz": 0.04,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H01-F2",
+   "area": "H01",
+   "name": "서류 캐비닛",
+   "use": "store",
+   "x": -160.6,
+   "z": -99.35,
+   "sx": 1.6,
+   "sz": 0.5,
+   "yaw": 0.0,
+   "model": "1F/FD_FileCabinet.fbx",
+   "h": 1.3,
+   "floorY": -19.7,
+   "items": [
+    {
+     "name": "서류함",
+     "count": 8,
+     "sx": 0.3,
+     "sy": 0.25,
+     "sz": 0.35,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H01-F3",
+   "area": "H01",
+   "name": "압수품 선반",
+   "use": "store",
+   "x": -176.3,
+   "z": -111.6,
+   "sx": 0.6,
+   "sz": 2.0,
+   "yaw": 0.0,
+   "model": "B5/RD_SupplyRack.fbx",
+   "h": 1.8,
+   "floorY": -19.7,
+   "items": [
+    {
+     "name": "압수품 상자",
+     "count": 6,
+     "sx": 0.4,
+     "sy": 0.3,
+     "sz": 0.3,
+     "model": ""
+    },
+    {
+     "name": "봉인 봉투",
+     "count": 4,
+     "sx": 0.25,
+     "sy": 0.02,
+     "sz": 0.35,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H01-F4",
+   "area": "H01",
+   "name": "소독 장비 선반",
+   "use": "care",
+   "x": -157.6,
+   "z": -112.9,
+   "sx": 1.6,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B5/ID_MixedSupplyShelf.fbx",
+   "h": 1.6,
+   "floorY": -19.7,
+   "items": [
+    {
+     "name": "소독제",
+     "count": 4,
+     "sx": 0.08,
+     "sy": 0.22,
+     "sz": 0.08,
+     "model": ""
+    },
+    {
+     "name": "장갑 상자",
+     "count": 3,
+     "sx": 0.25,
+     "sy": 0.1,
+     "sz": 0.12,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H01-F5",
+   "area": "H01",
+   "name": "보호구 보관함",
+   "use": "secu",
+   "x": -159.6,
+   "z": -113.4,
+   "sx": 0.5,
+   "sz": 1.4,
+   "yaw": 0.0,
+   "model": "1F/FD_Locker.fbx",
+   "h": 1.9,
+   "floorY": -19.7,
+   "items": [
+    {
+     "name": "방호복",
+     "count": 4,
+     "sx": 0.4,
+     "sy": 0.1,
+     "sz": 0.3,
+     "model": ""
+    },
+    {
+     "name": "헬멧",
+     "count": 2,
+     "sx": 0.25,
+     "sy": 0.2,
+     "sz": 0.3,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H01-F6",
+   "area": "H01",
+   "name": "면담칸 협탁",
+   "use": "admin",
+   "x": -166.6,
+   "z": -99.4,
+   "sx": 0.9,
+   "sz": 0.4,
+   "yaw": 0.0,
+   "model": "B5/LivingDesk.prefab",
+   "h": 0.7,
+   "floorY": -19.7,
+   "items": [
+    {
+     "name": "녹음기",
+     "count": 1,
+     "sx": 0.15,
+     "sy": 0.05,
+     "sz": 0.1,
+     "model": ""
+    },
+    {
+     "name": "서식",
+     "count": 5,
+     "sx": 0.23,
+     "sy": 0.02,
+     "sz": 0.31,
+     "model": "B4/Pickup_Clipboard.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-F1",
+   "area": "H02",
+   "name": "식판 회수대",
+   "use": "wash",
+   "x": -218.0,
+   "z": -97.0,
+   "sx": 1.8,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B4/BP_ReturnRack.fbx",
+   "h": 1.5,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 12,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "회수 통",
+     "count": 2,
+     "sx": 0.4,
+     "sy": 0.35,
+     "sz": 0.3,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H02-F2",
+   "area": "H02",
+   "name": "수저·냅킨 보급대",
+   "use": "food",
+   "x": -225.0,
+   "z": -93.2,
+   "sx": 1.2,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "1F/F1_KitchenCounter.fbx",
+   "h": 0.9,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "수저통",
+     "count": 4,
+     "sx": 0.1,
+     "sy": 0.15,
+     "sz": 0.1,
+     "model": ""
+    },
+    {
+     "name": "냅킨 상자",
+     "count": 3,
+     "sx": 0.2,
+     "sy": 0.1,
+     "sz": 0.12,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H02-F3",
+   "area": "H02",
+   "name": "식판 적재대",
+   "use": "food",
+   "x": -250.2,
+   "z": -95.0,
+   "sx": 1.2,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B3/BR_B3_SterileTrayRack.fbx",
+   "h": 1.6,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 20,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-F4",
+   "area": "H02",
+   "name": "급수대",
+   "use": "food",
+   "x": -259.3,
+   "z": -99.0,
+   "sx": 1.4,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B5/RD_DoubleWashSink.fbx",
+   "h": 0.95,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "물병",
+     "count": 8,
+     "sx": 0.08,
+     "sy": 0.25,
+     "sz": 0.08,
+     "model": "B5/Pickup_WaterBottle.fbx"
+    },
+    {
+     "name": "컵",
+     "count": 10,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-F5",
+   "area": "H02",
+   "name": "식사 벤치",
+   "use": "food",
+   "x": -243.0,
+   "z": -113.8,
+   "sx": 1.8,
+   "sz": 0.4,
+   "yaw": 0.0,
+   "model": "1F/F1_Bench.fbx",
+   "h": 0.45,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 4,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "컵",
+     "count": 4,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-F6",
+   "area": "H02",
+   "name": "공용 식탁",
+   "use": "food",
+   "x": -241.0,
+   "z": -103.2,
+   "sx": 2.0,
+   "sz": 0.9,
+   "yaw": 0.0,
+   "model": "B5/SF_BriefingTable.fbx",
+   "h": 0.75,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 8,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "컵",
+     "count": 8,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    },
+    {
+     "name": "수저통",
+     "count": 2,
+     "sx": 0.1,
+     "sy": 0.15,
+     "sz": 0.1,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H02-F7",
+   "area": "H02",
+   "name": "공용 식탁",
+   "use": "food",
+   "x": -236.0,
+   "z": -108.8,
+   "sx": 2.0,
+   "sz": 0.9,
+   "yaw": 0.0,
+   "model": "B5/SF_BriefingTable.fbx",
+   "h": 0.75,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 8,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "컵",
+     "count": 8,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-F8",
+   "area": "H02",
+   "name": "식판 반납 카트",
+   "use": "wash",
+   "x": -226.0,
+   "z": -118.8,
+   "sx": 0.9,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B5/RD_MealTransportCart.fbx",
+   "h": 1.0,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 10,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "잔반통",
+     "count": 1,
+     "sx": 0.4,
+     "sy": 0.45,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H02-F9",
+   "area": "H02",
+   "name": "식탁",
+   "use": "food",
+   "x": -217.5,
+   "z": -113.2,
+   "sx": 1.6,
+   "sz": 0.8,
+   "yaw": 0.0,
+   "model": "B5/SF_BriefingTable.fbx",
+   "h": 0.75,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 4,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "컵",
+     "count": 4,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H05-F1",
+   "area": "H05",
+   "name": "개인 사물함",
+   "use": "store",
+   "x": -241.5,
+   "z": -166.0,
+   "sx": 0.5,
+   "sz": 1.6,
+   "yaw": 0.0,
+   "model": "B5/RD_PersonalLocker.fbx",
+   "h": 1.8,
+   "floorY": -20.9,
+   "items": [
+    {
+     "name": "개인 상자",
+     "count": 4,
+     "sx": 0.35,
+     "sy": 0.25,
+     "sz": 0.3,
+     "model": ""
+    },
+    {
+     "name": "수건",
+     "count": 4,
+     "sx": 0.3,
+     "sy": 0.05,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H05-F2",
+   "area": "H05",
+   "name": "실내화 선반",
+   "use": "store",
+   "x": -237.2,
+   "z": -160.55,
+   "sx": 1.4,
+   "sz": 0.35,
+   "yaw": 0.0,
+   "model": "B5/S1_HygieneShelf.prefab",
+   "h": 0.45,
+   "floorY": -20.9,
+   "items": [
+    {
+     "name": "실내화",
+     "count": 6,
+     "sx": 0.3,
+     "sy": 0.08,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H05-F3",
+   "area": "H05",
+   "name": "협탁",
+   "use": "rest",
+   "x": -236.4,
+   "z": -168.0,
+   "sx": 0.5,
+   "sz": 0.5,
+   "yaw": 0.0,
+   "model": "B5/LivingDesk.prefab",
+   "h": 0.6,
+   "floorY": -20.9,
+   "items": [
+    {
+     "name": "물컵",
+     "count": 1,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    },
+    {
+     "name": "책",
+     "count": 2,
+     "sx": 0.17,
+     "sy": 0.03,
+     "sz": 0.24,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H05-F4",
+   "area": "H05",
+   "name": "협탁",
+   "use": "rest",
+   "x": -223.9,
+   "z": -168.0,
+   "sx": 0.5,
+   "sz": 0.5,
+   "yaw": 0.0,
+   "model": "B5/LivingDesk.prefab",
+   "h": 0.6,
+   "floorY": -20.9,
+   "items": [
+    {
+     "name": "물컵",
+     "count": 1,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    },
+    {
+     "name": "책",
+     "count": 1,
+     "sx": 0.17,
+     "sy": 0.03,
+     "sz": 0.24,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H05-F5",
+   "area": "H05",
+   "name": "빨래 바구니",
+   "use": "care",
+   "x": -220.6,
+   "z": -175.6,
+   "sx": 0.6,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "Common/CFD_LinenHamper.prefab",
+   "h": 0.8,
+   "floorY": -20.9,
+   "items": [
+    {
+     "name": "수건",
+     "count": 3,
+     "sx": 0.3,
+     "sy": 0.05,
+     "sz": 0.25,
+     "model": ""
+    },
+    {
+     "name": "의류",
+     "count": 4,
+     "sx": 0.35,
+     "sy": 0.08,
+     "sz": 0.3,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H05-F6",
+   "area": "H05",
+   "name": "공용 선반",
+   "use": "rest",
+   "x": -236.0,
+   "z": -176.6,
+   "sx": 1.6,
+   "sz": 0.4,
+   "yaw": 0.0,
+   "model": "B5/RD_SupplyRack.fbx",
+   "h": 1.2,
+   "floorY": -20.9,
+   "items": [
+    {
+     "name": "책",
+     "count": 8,
+     "sx": 0.17,
+     "sy": 0.03,
+     "sz": 0.24,
+     "model": ""
+    },
+    {
+     "name": "보드게임",
+     "count": 2,
+     "sx": 0.3,
+     "sy": 0.06,
+     "sz": 0.3,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H05-F7",
+   "area": "H05",
+   "name": "책상 의자",
+   "use": "rest",
+   "x": -227.8,
+   "z": -174.3,
+   "sx": 0.45,
+   "sz": 0.45,
+   "yaw": 0.0,
+   "model": "B5/SC_TaskChair.fbx",
+   "h": 0.9,
+   "floorY": -20.9,
+   "items": []
+  },
+  {
+   "id": "H09-F1",
+   "area": "H09",
+   "name": "오염 식판 대기 랙",
+   "use": "wash",
+   "x": -281.0,
+   "z": -174.4,
+   "sx": 1.4,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B4/BP_ReturnRack.fbx",
+   "h": 1.5,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "오염 식판",
+     "count": 16,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H09-F2",
+   "area": "H09",
+   "name": "잔반 통",
+   "use": "wash",
+   "x": -282.8,
+   "z": -172.2,
+   "sx": 0.6,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "",
+   "h": 0,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "잔반통",
+     "count": 2,
+     "sx": 0.4,
+     "sy": 0.45,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H09-F3",
+   "area": "H09",
+   "name": "청결 식판 선반",
+   "use": "food",
+   "x": -302.6,
+   "z": -171.8,
+   "sx": 0.5,
+   "sz": 1.6,
+   "yaw": 0.0,
+   "model": "B3/BR_B3_SterileTrayRack.fbx",
+   "h": 1.8,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 24,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H09-F4",
+   "area": "H09",
+   "name": "배식 용기 선반",
+   "use": "food",
+   "x": -297.0,
+   "z": -165.7,
+   "sx": 1.6,
+   "sz": 0.5,
+   "yaw": 0.0,
+   "model": "B5/ID_MixedSupplyShelf.fbx",
+   "h": 1.6,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "보온 용기",
+     "count": 6,
+     "sx": 0.25,
+     "sy": 0.25,
+     "sz": 0.25,
+     "model": ""
+    },
+    {
+     "name": "국자",
+     "count": 4,
+     "sx": 0.35,
+     "sy": 0.05,
+     "sz": 0.1,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H09-F5",
+   "area": "H09",
+   "name": "위생 선반",
+   "use": "care",
+   "x": -293.6,
+   "z": -165.7,
+   "sx": 1.4,
+   "sz": 0.5,
+   "yaw": 0.0,
+   "model": "B5/S1_HygieneShelf.prefab",
+   "h": 1.6,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "소독제",
+     "count": 3,
+     "sx": 0.08,
+     "sy": 0.22,
+     "sz": 0.08,
+     "model": ""
+    },
+    {
+     "name": "장갑 상자",
+     "count": 2,
+     "sx": 0.25,
+     "sy": 0.1,
+     "sz": 0.12,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H09-F6",
+   "area": "H09",
+   "name": "운반 카트",
+   "use": "food",
+   "x": -298.0,
+   "z": -179.6,
+   "sx": 0.9,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B5/RD_MealTransportCart.fbx",
+   "h": 1.0,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "보온 상자",
+     "count": 4,
+     "sx": 0.5,
+     "sy": 0.35,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H09-F7",
+   "area": "H09",
+   "name": "배분 작업대",
+   "use": "food",
+   "x": -295.5,
+   "z": -176.6,
+   "sx": 1.8,
+   "sz": 0.75,
+   "yaw": 0.0,
+   "model": "B5/RD_MealAssemblyIsland.fbx",
+   "h": 0.95,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 6,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "계량컵",
+     "count": 3,
+     "sx": 0.1,
+     "sy": 0.12,
+     "sz": 0.1,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H01-F7",
+   "area": "H01",
+   "name": "신장 측정판·저울",
+   "use": "secu",
+   "x": -167.4,
+   "z": -103.95,
+   "sx": 0.8,
+   "sz": 0.5,
+   "yaw": 0.0,
+   "model": "SectorVarco/IntakeDialScale.fbx",
+   "h": 1.8,
+   "floorY": -19.7,
+   "items": [
+    {
+     "name": "줄자",
+     "count": 1,
+     "sx": 0.08,
+     "sy": 0.04,
+     "sz": 0.08,
+     "model": ""
+    },
+    {
+     "name": "기록판",
+     "count": 1,
+     "sx": 0.23,
+     "sy": 0.03,
+     "sz": 0.31,
+     "model": "B4/Pickup_Clipboard.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H01-F8",
+   "area": "H01",
+   "name": "안내 단말기",
+   "use": "admin",
+   "x": -160.4,
+   "z": -106.0,
+   "sx": 0.6,
+   "sz": 0.4,
+   "yaw": 0.0,
+   "model": "B4/BO_TrialControlConsole.fbx",
+   "h": 1.2,
+   "floorY": -19.7,
+   "items": [
+    {
+     "name": "번호표",
+     "count": 1,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.06,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H02-F10",
+   "area": "H02",
+   "name": "손 세정대",
+   "use": "care",
+   "x": -232.0,
+   "z": -95.0,
+   "sx": 1.2,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B5/RD_SanitaryBasin.fbx",
+   "h": 0.9,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "비누",
+     "count": 2,
+     "sx": 0.08,
+     "sy": 0.04,
+     "sz": 0.06,
+     "model": ""
+    },
+    {
+     "name": "종이 타월",
+     "count": 2,
+     "sx": 0.25,
+     "sy": 0.12,
+     "sz": 0.12,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H02-F11",
+   "area": "H02",
+   "name": "분리수거 통",
+   "use": "wash",
+   "x": -218.5,
+   "z": -108.6,
+   "sx": 0.9,
+   "sz": 0.5,
+   "yaw": 0.0,
+   "model": "",
+   "h": 0,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "수거 통",
+     "count": 3,
+     "sx": 0.35,
+     "sy": 0.5,
+     "sz": 0.35,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H02-F12",
+   "area": "H02",
+   "name": "식사 벤치",
+   "use": "food",
+   "x": -222.0,
+   "z": -111.4,
+   "sx": 1.8,
+   "sz": 0.4,
+   "yaw": 0.0,
+   "model": "1F/F1_Bench.fbx",
+   "h": 0.45,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "식판",
+     "count": 3,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-F13",
+   "area": "H02",
+   "name": "배식 대기 카트",
+   "use": "food",
+   "x": -251.0,
+   "z": -111.6,
+   "sx": 1.0,
+   "sz": 0.6,
+   "yaw": 0.0,
+   "model": "B5/OD_SealedMealCart.fbx",
+   "h": 1.1,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "국통",
+     "count": 2,
+     "sx": 0.35,
+     "sy": 0.35,
+     "sz": 0.35,
+     "model": ""
+    },
+    {
+     "name": "밀폐 식판",
+     "count": 6,
+     "sx": 0.45,
+     "sy": 0.05,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H05-F8",
+   "area": "H05",
+   "name": "세면 수납장",
+   "use": "care",
+   "x": -223.0,
+   "z": -160.5,
+   "sx": 1.2,
+   "sz": 0.4,
+   "yaw": 0.0,
+   "model": "B5/S1_HygieneShelf.prefab",
+   "h": 1.6,
+   "floorY": -20.9,
+   "items": [
+    {
+     "name": "세면도구",
+     "count": 4,
+     "sx": 0.18,
+     "sy": 0.08,
+     "sz": 0.1,
+     "model": ""
+    },
+    {
+     "name": "수건",
+     "count": 4,
+     "sx": 0.3,
+     "sy": 0.05,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H09-F8",
+   "area": "H09",
+   "name": "손 세정대",
+   "use": "care",
+   "x": -279.5,
+   "z": -171.0,
+   "sx": 0.5,
+   "sz": 1.0,
+   "yaw": 0.0,
+   "model": "B5/RD_SanitaryBasin.fbx",
+   "h": 0.9,
+   "floorY": -20.0,
+   "items": [
+    {
+     "name": "비누",
+     "count": 2,
+     "sx": 0.08,
+     "sy": 0.04,
+     "sz": 0.06,
+     "model": ""
+    },
+    {
+     "name": "종이 타월",
+     "count": 1,
+     "sx": 0.25,
+     "sy": 0.12,
+     "sz": 0.12,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C12-1",
+   "area": "H01-H02",
+   "name": "공구 보관함",
+   "use": "cargo",
+   "x": -184.9347613299459,
+   "z": -103.1197034065353,
+   "sx": 1.6,
+   "sz": 0.6,
+   "yaw": -179.96181229223382,
+   "model": "1F/FD_ToolCart.fbx",
+   "h": 1.0,
+   "floorY": -19.756042913310726,
+   "items": [
+    {
+     "name": "공구 상자",
+     "count": 3,
+     "sx": 0.45,
+     "sy": 0.2,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C12-2",
+   "area": "H01-H02",
+   "name": "접수 물품 상자 더미",
+   "use": "cargo",
+   "x": -193.72250403002354,
+   "z": -108.69447949827979,
+   "sx": 1.6,
+   "sz": 0.6,
+   "yaw": 179.70982608372137,
+   "model": "",
+   "h": 0,
+   "floorY": -19.85547376404402,
+   "items": [
+    {
+     "name": "상자",
+     "count": 4,
+     "sx": 0.5,
+     "sy": 0.4,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C12-3",
+   "area": "H01-H02",
+   "name": "소화기·비상함",
+   "use": "cargo",
+   "x": -202.9653653644443,
+   "z": -103.20578875188001,
+   "sx": 1.6,
+   "sz": 0.6,
+   "yaw": 179.40073641212237,
+   "model": "",
+   "h": 0,
+   "floorY": -19.960800029381545,
+   "items": [
+    {
+     "name": "소화기",
+     "count": 2,
+     "sx": 0.18,
+     "sy": 0.6,
+     "sz": 0.18,
+     "model": ""
+    },
+    {
+     "name": "비상 키트",
+     "count": 1,
+     "sx": 0.35,
+     "sy": 0.2,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C18-1",
+   "area": "H01-H08",
+   "name": "린넨 카트",
+   "use": "cargo",
+   "x": -167.02733869255934,
+   "z": -121.74002406787118,
+   "sx": 1.4,
+   "sz": 0.6,
+   "yaw": 87.49115717649163,
+   "model": "B5/RD_LinenReturnCart.fbx",
+   "h": 1.1,
+   "floorY": -19.965196071168734,
+   "items": [
+    {
+     "name": "린넨 묶음",
+     "count": 6,
+     "sx": 0.4,
+     "sy": 0.2,
+     "sz": 0.3,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C18-2",
+   "area": "H01-H08",
+   "name": "세탁물 자루",
+   "use": "cargo",
+   "x": -161.18073812644923,
+   "z": -129.01894899811802,
+   "sx": 1.4,
+   "sz": 0.6,
+   "yaw": 88.06881545645717,
+   "model": "",
+   "h": 0,
+   "floorY": -20.490661961705758,
+   "items": [
+    {
+     "name": "자루",
+     "count": 4,
+     "sx": 0.45,
+     "sy": 0.6,
+     "sz": 0.45,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C18-3",
+   "area": "H01-H08",
+   "name": "침구 선반",
+   "use": "cargo",
+   "x": -166.51250901515553,
+   "z": -135.7068779058537,
+   "sx": 1.4,
+   "sz": 0.6,
+   "yaw": 87.97691762600823,
+   "model": "B5/RD_LinenRack.fbx",
+   "h": 1.7,
+   "floorY": -20.997915601530096,
+   "items": [
+    {
+     "name": "담요",
+     "count": 6,
+     "sx": 0.5,
+     "sy": 0.08,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C18-4",
+   "area": "H01-H08",
+   "name": "소화기·비상함",
+   "use": "cargo",
+   "x": -160.63337064816457,
+   "z": -142.45473007924733,
+   "sx": 1.4,
+   "sz": 0.6,
+   "yaw": 86.9821982370966,
+   "model": "",
+   "h": 0,
+   "floorY": -21.479382997098547,
+   "items": [
+    {
+     "name": "소화기",
+     "count": 2,
+     "sx": 0.18,
+     "sy": 0.6,
+     "sz": 0.18,
+     "model": ""
+    },
+    {
+     "name": "비상 키트",
+     "count": 1,
+     "sx": 0.35,
+     "sy": 0.2,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C25-1",
+   "area": "H02-H05",
+   "name": "벽부착 소화기함",
+   "use": "cargo",
+   "x": -228.5387803194547,
+   "z": -128.97612386667592,
+   "sx": 1.2,
+   "sz": 0.35,
+   "yaw": 84.42424235126313,
+   "model": "",
+   "h": 0,
+   "floorY": -20.125046834331158,
+   "items": [
+    {
+     "name": "소화기",
+     "count": 2,
+     "sx": 0.18,
+     "sy": 0.6,
+     "sz": 0.18,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C25-2",
+   "area": "H02-H05",
+   "name": "벽부착 점검함",
+   "use": "cargo",
+   "x": -231.53650846732987,
+   "z": -137.22673705257947,
+   "sx": 1.2,
+   "sz": 0.35,
+   "yaw": 86.86155979880168,
+   "model": "Common/P02_WallStorageCabinet.prefab",
+   "h": 0.9,
+   "floorY": -20.350108183349704,
+   "items": [
+    {
+     "name": "점검표",
+     "count": 2,
+     "sx": 0.23,
+     "sy": 0.02,
+     "sz": 0.31,
+     "model": "B4/Pickup_Clipboard.fbx"
+    }
+   ]
+  },
+  {
+   "id": "C25-3",
+   "area": "H02-H05",
+   "name": "벽부착 수건 선반",
+   "use": "cargo",
+   "x": -227.64249001677095,
+   "z": -145.08313315357046,
+   "sx": 1.2,
+   "sz": 0.35,
+   "yaw": 88.7596325899419,
+   "model": "B5/S1_HygieneShelf.prefab",
+   "h": 1.2,
+   "floorY": -20.603554043410877,
+   "items": [
+    {
+     "name": "수건",
+     "count": 6,
+     "sx": 0.3,
+     "sy": 0.05,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C25-4",
+   "area": "H02-H05",
+   "name": "벽부착 소화기함",
+   "use": "cargo",
+   "x": -231.21738086831758,
+   "z": -152.1074303683,
+   "sx": 1.2,
+   "sz": 0.35,
+   "yaw": 90.45524208012867,
+   "model": "",
+   "h": 0,
+   "floorY": -20.797786671683923,
+   "items": [
+    {
+     "name": "소화기",
+     "count": 2,
+     "sx": 0.18,
+     "sy": 0.6,
+     "sz": 0.18,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C29-1",
+   "area": "H02-H09",
+   "name": "식판 운반 상자",
+   "use": "cargo",
+   "x": -252.22627494992452,
+   "z": -131.26121896226536,
+   "sx": 1.2,
+   "sz": 0.6,
+   "yaw": 130.87293298487637,
+   "model": "",
+   "h": 0,
+   "floorY": -20.012,
+   "items": [
+    {
+     "name": "식판 상자",
+     "count": 3,
+     "sx": 0.5,
+     "sy": 0.3,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C29-2",
+   "area": "H02-H09",
+   "name": "소화기·비상함",
+   "use": "cargo",
+   "x": -264.37844179429203,
+   "z": -136.51788297416965,
+   "sx": 1.2,
+   "sz": 0.6,
+   "yaw": 132.33910883543342,
+   "model": "",
+   "h": 0,
+   "floorY": -20.012,
+   "items": [
+    {
+     "name": "소화기",
+     "count": 2,
+     "sx": 0.18,
+     "sy": 0.6,
+     "sz": 0.18,
+     "model": ""
+    },
+    {
+     "name": "비상 키트",
+     "count": 1,
+     "sx": 0.35,
+     "sy": 0.2,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C29-3",
+   "area": "H02-H09",
+   "name": "보온 상자 더미",
+   "use": "cargo",
+   "x": -266.34123566994714,
+   "z": -146.91121323002855,
+   "sx": 1.2,
+   "sz": 0.6,
+   "yaw": 132.430579502482,
+   "model": "",
+   "h": 0,
+   "floorY": -20.012,
+   "items": [
+    {
+     "name": "보온 상자",
+     "count": 4,
+     "sx": 0.5,
+     "sy": 0.35,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "C29-4",
+   "area": "H02-H09",
+   "name": "세척액 드럼",
+   "use": "cargo",
+   "x": -280.4981582360669,
+   "z": -154.40022737209998,
+   "sx": 1.2,
+   "sz": 0.6,
+   "yaw": 130.76887896060785,
+   "model": "",
+   "h": 0,
+   "floorY": -20.012,
+   "items": [
+    {
+     "name": "드럼",
+     "count": 2,
+     "sx": 0.58,
+     "sy": 0.88,
+     "sz": 0.58,
+     "model": ""
+    }
+   ]
+  }
+ ],
+ "onTop": [
+  {
+   "id": "H01-O1",
+   "room": "H01",
+   "suffix": "Check-in bench/Check-in bench",
+   "name": "기존 접수대 위",
+   "items": [
+    {
+     "name": "서류철",
+     "count": 4,
+     "sx": 0.23,
+     "sy": 0.03,
+     "sz": 0.31,
+     "model": "B4/Pickup_Clipboard.fbx"
+    },
+    {
+     "name": "스캐너",
+     "count": 1,
+     "sx": 0.3,
+     "sy": 0.1,
+     "sz": 0.25,
+     "model": ""
+    },
+    {
+     "name": "인식표 바구니",
+     "count": 2,
+     "sx": 0.3,
+     "sy": 0.12,
+     "sz": 0.2,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H01-O2",
+   "room": "H01",
+   "suffix": "belongings 01/Anchor BX_EscortBench",
+   "name": "기존 호송 벤치1 위",
+   "items": [
+    {
+     "name": "소지품 가방",
+     "count": 3,
+     "sx": 0.4,
+     "sy": 0.25,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H01-O3",
+   "room": "H01",
+   "suffix": "belongings 02/Anchor BX_EscortBench",
+   "name": "기존 호송 벤치2 위",
+   "items": [
+    {
+     "name": "소지품 가방",
+     "count": 2,
+     "sx": 0.4,
+     "sy": 0.25,
+     "sz": 0.25,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H02-O1",
+   "room": "H02",
+   "suffix": "04 Serving counter/Serving counter",
+   "name": "기존 배식대 위",
+   "items": [
+    {
+     "name": "국통",
+     "count": 2,
+     "sx": 0.35,
+     "sy": 0.35,
+     "sz": 0.35,
+     "model": ""
+    },
+    {
+     "name": "식판",
+     "count": 10,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-O2",
+   "room": "H02",
+   "suffix": "01 Rear group table/Rear group table",
+   "name": "기존 식탁(후) 위",
+   "items": [
+    {
+     "name": "식판",
+     "count": 4,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "컵",
+     "count": 4,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-O3",
+   "room": "H02",
+   "suffix": "02 Center group table/Center group table",
+   "name": "기존 식탁(중) 위",
+   "items": [
+    {
+     "name": "식판",
+     "count": 4,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "컵",
+     "count": 4,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-O4",
+   "room": "H02",
+   "suffix": "03 Front group table/Front group table",
+   "name": "기존 식탁(전) 위",
+   "items": [
+    {
+     "name": "식판",
+     "count": 4,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    },
+    {
+     "name": "컵",
+     "count": 4,
+     "sx": 0.08,
+     "sy": 0.1,
+     "sz": 0.08,
+     "model": "B5/Pickup_MetalCup.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-O5",
+   "room": "H02",
+   "suffix": "Bay 1/BL_DiningSet",
+   "name": "기존 식탁 세트 위",
+   "items": [
+    {
+     "name": "식판",
+     "count": 6,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H02-O6",
+   "room": "H02",
+   "suffix": "Bay 3/BL_DiningSet",
+   "name": "기존 식탁 세트 위",
+   "items": [
+    {
+     "name": "식판",
+     "count": 6,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H05-O1",
+   "room": "H05",
+   "suffix": "01 Left bed/Left bed",
+   "name": "기존 침대(좌) 위",
+   "items": [
+    {
+     "name": "베개",
+     "count": 1,
+     "sx": 0.5,
+     "sy": 0.12,
+     "sz": 0.35,
+     "model": ""
+    },
+    {
+     "name": "담요",
+     "count": 1,
+     "sx": 0.5,
+     "sy": 0.08,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H05-O2",
+   "room": "H05",
+   "suffix": "02 Right bed/Right bed",
+   "name": "기존 침대(우) 위",
+   "items": [
+    {
+     "name": "베개",
+     "count": 1,
+     "sx": 0.5,
+     "sy": 0.12,
+     "sz": 0.35,
+     "model": ""
+    },
+    {
+     "name": "담요",
+     "count": 1,
+     "sx": 0.5,
+     "sy": 0.08,
+     "sz": 0.4,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H05-O3",
+   "room": "H05",
+   "suffix": "divider 1/S1_LivingDesk",
+   "name": "기존 공용 책상 위",
+   "items": [
+    {
+     "name": "책",
+     "count": 3,
+     "sx": 0.17,
+     "sy": 0.03,
+     "sz": 0.24,
+     "model": ""
+    },
+    {
+     "name": "스탠드",
+     "count": 1,
+     "sx": 0.15,
+     "sy": 0.4,
+     "sz": 0.15,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H09-O1",
+   "room": "H09",
+   "suffix": "01 Tray sorting counter/Tray sorting counter",
+   "name": "기존 식판분류대 위",
+   "items": [
+    {
+     "name": "식판",
+     "count": 12,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H09-O2",
+   "room": "H09",
+   "suffix": "portioning counter 01/Anchor F1_KitchenCounter",
+   "name": "기존 조리대 위",
+   "items": [
+    {
+     "name": "국자",
+     "count": 2,
+     "sx": 0.35,
+     "sy": 0.05,
+     "sz": 0.1,
+     "model": ""
+    },
+    {
+     "name": "집게",
+     "count": 3,
+     "sx": 0.25,
+     "sy": 0.03,
+     "sz": 0.05,
+     "model": ""
+    }
+   ]
+  },
+  {
+   "id": "H09-O3",
+   "room": "H09",
+   "suffix": "portioning counter 02/Anchor FD_KitchenCounter",
+   "name": "기존 오염측 조리대 위",
+   "items": [
+    {
+     "name": "오염 식판",
+     "count": 8,
+     "sx": 0.45,
+     "sy": 0.03,
+     "sz": 0.33,
+     "model": "B5/MealTray.fbx"
+    }
+   ]
+  },
+  {
+   "id": "H09-O4",
+   "room": "H09",
+   "suffix": "Bay 2/RD_TrayDishwasher",
+   "name": "기존 세척기 위",
+   "items": [
+    {
+     "name": "식판 랙",
+     "count": 2,
+     "sx": 0.5,
+     "sy": 0.1,
+     "sz": 0.5,
+     "model": ""
+    }
+   ]
+  }
+ ]
+}
